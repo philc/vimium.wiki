@@ -1,3 +1,18 @@
-Welcome to the vimium wiki!
-
 TODO:
+
+* Save the scroll position of the closed tab when using the 'u' command.
+* Add a UI for entering a config file.
+ - Save the file to the browser's storage.
+ - Parse the config file on startup and when it's changed.
+ - Show a list of supported commands and inline help on the config file page.
+* Support the vim find interface via /searchterm. Find-as-you-type. (A custom find engine may be difficult if native Chrome doesn't have something for us).
+* Link highlighting
+  - Document why vimperator thinks the numbering system is better
+  - Avoid use a timer system like vimperator; only navigate to a link when you type a full completion.
+  - Support copying of URLs
+* Navigate back and forward in history
+* Support quick searches and navigation, e.g. ":open search term" => google search for search term. If search term looks like a URL, it should open the URL directory.
+* Open new tabs (Shift+O, Shift T)
+* Support i'm feeling lucky search, e.g. ":ifl ruby array" => Ruby's array docs
+* Zooming (zi and zo)
+* A configurable exclusion list, where matching URLs will be completely ignored by vimium. Does this fit in the config file, or will it needs its own UI?
