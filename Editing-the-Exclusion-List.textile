@@ -1,4 +1,4 @@
-Sometimes websites use the keyboard shortcuts that make Vimium so useful; in these cases you probably want to tell Vimium not to run on that particular page. Fortunately, vimium comes with the ability to define an "exclusion list" of sites that you don't want it to run on.
+Sometimes websites make use of the keyboard shortcuts that make Vimium so useful; in these cases you probably want to tell Vimium not to run on that particular page. Fortunately, vimium comes with the ability to define an "exclusion list" of sites that you don't want it to run on.
 
 To edit this list,
 
