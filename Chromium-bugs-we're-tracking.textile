@@ -4,3 +4,12 @@ Add the ability to manipulate the clipboard from content scripts or background p
 
 Content scripts on view-source: pages
 "30516":http://code.google.com/p/chromium/issues/detail?id=30516
+
+Javascript: initKeyboardEvent has no effect
+It may be possible to trigger the native find dialog programmatically by using something like
+event=document.createEvent("KeyboardEvent");
+event.initKeyboardEvent("keydown", true, true, null, "U+0046", 0, "accel"); // 046 is F; accel = meta
+document.body.dispatchEvent(event);
+
+However, I can't run this experiment because event.metaKey is always false, I believe because of this bug:
+"27048":http://code.google.com/p/chromium/issues/detail?id=27048
