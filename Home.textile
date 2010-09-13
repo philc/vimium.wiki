@@ -1,5 +1,4 @@
-TODO:
-
+0.1:
 * Save the scroll position of the closed tab when using the 'u' command.
 * Add a UI for entering a config file.
  - Save the file to the browser's storage.
@@ -11,8 +10,13 @@ TODO:
   - Avoid use a timer system like vimperator; only navigate to a link when you type a full completion.
   - Support copying of URLs
 * Navigate back and forward in history
+* Zooming (zi and zo)
+
+0.2:
 * Support quick searches and navigation, e.g. ":open search term" => google search for search term. If search term looks like a URL, it should open the URL directory.
 * Open new tabs (Shift+O, Shift T)
 * Support i'm feeling lucky search, e.g. ":ifl ruby array" => Ruby's array docs
-* Zooming (zi and zo)
 * A configurable exclusion list, where matching URLs will be completely ignored by vimium. Does this fit in the config file, or will it needs its own UI?
+
+Future:
+* Support the smart-bar-like functionality, but via the command line.
