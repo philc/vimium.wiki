@@ -35,3 +35,6 @@ Ability to add global keyboard shortcuts (without using a content script). Right
 
 Content scripts are unable to access window.frames[i].
 "20773":https://code.google.com/p/chromium/issues/detail?id=20773
+
+When we support running on pages with the file:// protocol, note that Chrome only allows extensions to run on file:///, whereas files can be opened with file://
+"40846":http://code.google.com/p/chromium/issues/detail?id=40846
