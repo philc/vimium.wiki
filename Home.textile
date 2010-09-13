@@ -1,5 +1,6 @@
 0.1:
 * Save the scroll position of the closed tab when using the 'u' command. *Done (mostly, may need love)*
+* Navigate back and forward in history *Done*
 * Add a UI for entering a config file.
  - Save the file to the browser's storage.
  - Parse the config file on startup and when it's changed.
@@ -9,7 +10,6 @@
   - Document why vimperator thinks the numbering system is better
   - Avoid use a timer system like vimperator; only navigate to a link when you type a full completion.
   - Support copying of URLs
-* Navigate back and forward in history *Done*
 * Zooming (zi and zo)
 
 0.2:
