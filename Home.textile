@@ -13,9 +13,9 @@
 * Zooming (zi and zo)
 
 0.2:
-* Support quick searches and navigation, e.g. ":open search term" => google search for search term. If search term looks like a URL, it should open the URL directory.
+* Support quick searches and navigation, e.g. ":open search term" => google search for search term. If search term looks like a URL, it should open the URL directly.
 * Open new tabs (Shift+O, Shift T)
-* Support i'm feeling lucky search, e.g. ":ifl ruby array" => Ruby's array docs
+* Support I'm feeling lucky search, e.g. ":ifl ruby array" => Ruby's array docs
 * A configurable exclusion list, where matching URLs will be completely ignored by vimium. Does this fit in the config file, or will it needs its own UI?
 
 Future:
