@@ -6,7 +6,7 @@
   - Implement shift+F
 * Zooming (zi and zo) *Done*
 * A configurable exclusion list, where matching URLs will be completely ignored by vimium. Does this fit in the config file, or will it needs its own UI?
-* Give the heads up display some love -- position to the left of the "popup detected" HUD that Chrome uses.
+* Give the heads up display some love -- position to the left of the "popup detected" HUD that Chrome uses. *Done*
 
 0.2:
 * Support copying of URLs via link hints
