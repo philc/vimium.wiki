@@ -18,4 +18,7 @@ Content scripts are run multiple times on some pages. This is the root cause of 
 "32346":http://code.google.com/p/chromium/issues/detail?id=32346
 
 Simulated links made from content scripts trigger the popup blocker. This is the root cause of #26.
-http://code.google.com/p/chromium/issues/detail?id=32350
+"32350":http://code.google.com/p/chromium/issues/detail?id=32350
+
+When restoring tabs, we don't preserve Chrome's tab order or history. Here is a feature request for Chrome to give us an API to hook into their tab reopening system, which would solve both issues for us.
+"14737":http://code.google.com/p/chromium/issues/detail?id=14737
