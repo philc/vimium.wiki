@@ -3,12 +3,11 @@
 * Navigate back and forward in history *Done*
 * Support the vim find interface via /searchterm. Find-as-you-type. (A custom find engine may be difficult if native Chrome doesn't have something for us).
 * Link highlighting
-  - Document why vimperator thinks the numbering system is better
-  - Avoid use a timer system like vimperator; only navigate to a link when you type a full completion.
-  - Support copying of URLs
+  - Implement shift+F
 * Zooming (zi and zo) *Done*
 
 0.2:
+* Support copying of URLs via link hints
 * A configurable default page zoom level (so all new pages you go to can have some non-default zoom level) *Done*
 * Add a UI for entering a config file.
  - Save the file to the browser's storage.
