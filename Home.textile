@@ -6,9 +6,10 @@
   - Document why vimperator thinks the numbering system is better
   - Avoid use a timer system like vimperator; only navigate to a link when you type a full completion.
   - Support copying of URLs
-* Zooming (zi and zo)
+* Zooming (zi and zo) (Still need to remember the last-used zoom position for the page in the extension's storage)
 
 0.2:
+* A configurable default page zoom level (so all new pages you go to can have some non-default zoom level)
 * Add a UI for entering a config file.
  - Save the file to the browser's storage.
  - Parse the config file on startup and when it's changed.
