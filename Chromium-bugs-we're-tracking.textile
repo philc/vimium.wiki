@@ -16,3 +16,6 @@ However, I can't run this experiment because event.metaKey is always false, I be
 
 Content scripts are run multiple times on some pages. This is the root cause of #10.
 "32346":http://code.google.com/p/chromium/issues/detail?id=32346
+
+Simulated links made from content scripts trigger the popup blocker. This is the root cause of #26.
+http://code.google.com/p/chromium/issues/detail?id=32350
