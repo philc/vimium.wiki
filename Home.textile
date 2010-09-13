@@ -1,5 +1,5 @@
 0.1:
-* Save the scroll position of the closed tab when using the 'u' command.
+* Save the scroll position of the closed tab when using the 'u' command. *Done (mostly, may need love)*
 * Add a UI for entering a config file.
  - Save the file to the browser's storage.
  - Parse the config file on startup and when it's changed.
