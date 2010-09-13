@@ -8,7 +8,7 @@
 * Give the heads up display some love -- position to the left of the "popup detected" HUD that Chrome uses. *Done*
 
 0.2:
-* Support copying of URLs via link hints
+* Support copying of URLs via link hints *Done*
 * A configurable default page zoom level (so all new pages you go to can have some non-default zoom level) *Done*
 * Add a UI for entering a config file.
  - Save the file to the browser's storage.
