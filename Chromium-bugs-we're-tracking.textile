@@ -23,6 +23,6 @@ Simulated links made from content scripts trigger the popup blocker. This is the
 When restoring tabs, we don't preserve Chrome's tab order or history. Here is a feature request for Chrome to give us an API to hook into their tab reopening system, which would solve both issues for us.
 "14737":http://code.google.com/p/chromium/issues/detail?id=14737
 
-Content scripts don't run on non-html (images)
+Content scripts don't run on non-html (images). Issue #99.
 "12082":http://code.google.com/p/chromium/issues/detail?id=12082
 "32619":http://code.google.com/p/chromium/issues/detail?id=32619
