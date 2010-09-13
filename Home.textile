@@ -2,10 +2,9 @@
 * Save the scroll position of the closed tab when using the 'u' command. *Done*
 * Navigate back and forward in history *Done*
 * Support the vim find interface via /searchterm. Find-as-you-type. (A custom find engine may be difficult if native Chrome doesn't have something for us).
-* Link highlighting
-  - Implement shift+F
+* Link highlighting *Done*
 * Zooming (zi and zo) *Done*
-* A configurable exclusion list, where matching URLs will be completely ignored by vimium. Does this fit in the config file, or will it needs its own UI?
+* A configurable exclusion list, where matching URLs will be completely ignored by vimium. Does this fit in the config file, or will it needs its own UI? *Done (given its own UI)*
 * Give the heads up display some love -- position to the left of the "popup detected" HUD that Chrome uses. *Done*
 
 0.2:
