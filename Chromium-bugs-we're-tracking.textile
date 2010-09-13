@@ -35,3 +35,6 @@ Content scripts are unable to access window.frames[i].
 
 When we support running on pages with the file:// protocol, note that Chrome only allows extensions to run on file:///, whereas files can be opened with file://
 "40846":http://code.google.com/p/chromium/issues/detail?id=40846
+
+Content scripts do not have access to a page's iframes. This would probably make support for iframes easier:
+"20773":http://code.google.com/p/chromium/issues/detail?id=20773
