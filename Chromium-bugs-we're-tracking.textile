@@ -27,11 +27,11 @@ Content scripts don't run on non-html (images). Issue #99.
 "12082":http://code.google.com/p/chromium/issues/detail?id=12082
 "32619":http://code.google.com/p/chromium/issues/detail?id=32619
 
-Implement extensions APIs to execute browser commands. Would be nice if they exposed the ability do a native Restore Tab, to close the 'save password' or Download box, etc. (I.e. A more general form of initKeyboardEvent)
+Implement extensions APIs to execute browser commands. Would be nice if they exposed the ability do a native Restore Tab, to close the 'save password' or Download box, etc. (I.e. A more general form of the initKeyboardEvent issue.)
 "28084":http://code.google.com/p/chromium/issues/detail?id=28084
 
 Ability to add global keyboard shortcuts (without using a content script). Right now Previous / Next Tab does not work if the content scripts haven't loaded, which is annoying.
 "27702":http://code.google.com/p/chromium/issues/detail?id=27702
 
-Currently, content scripts are unable to access window.frames[i].
-"20773:https://code.google.com/p/chromium/issues/detail?id=20773
+Content scripts are unable to access window.frames[i].
+"20773":https://code.google.com/p/chromium/issues/detail?id=20773
