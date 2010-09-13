@@ -9,7 +9,7 @@
   - Document why vimperator thinks the numbering system is better
   - Avoid use a timer system like vimperator; only navigate to a link when you type a full completion.
   - Support copying of URLs
-* Navigate back and forward in history
+* Navigate back and forward in history *Done*
 * Zooming (zi and zo)
 
 0.2:
