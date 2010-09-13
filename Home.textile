@@ -1,4 +1,3 @@
 Welcome to the vimium wiki!
 
 TODO:
-- ESC should drop me out of insert mode and focus me out of a text box so I can execute vimium commands.
