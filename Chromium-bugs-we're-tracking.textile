@@ -15,4 +15,4 @@ However, I can't run this experiment because event.metaKey is always false, I be
 "27048":http://code.google.com/p/chromium/issues/detail?id=27048
 
 Content scripts are run multiple times on some pages. This is the root cause of #10.
-http://code.google.com/p/chromium/issues/detail?id=32346
+"32346":http://code.google.com/p/chromium/issues/detail?id=32346
