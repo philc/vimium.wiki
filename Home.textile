@@ -9,7 +9,7 @@
 * Zooming (zi and zo) *Done*
 
 0.2:
-* A configurable default page zoom level (so all new pages you go to can have some non-default zoom level)
+* A configurable default page zoom level (so all new pages you go to can have some non-default zoom level) *Done*
 * Add a UI for entering a config file.
  - Save the file to the browser's storage.
  - Parse the config file on startup and when it's changed.
