@@ -38,3 +38,10 @@ When we support running on pages with the file:// protocol, note that Chrome onl
 
 Content scripts do not have access to a page's iframes. This would probably make support for iframes easier:
 "20773":http://code.google.com/p/chromium/issues/detail?id=20773
+
+
+Different keydown event behavior between Windows and OS X
+"48107":http://code.google.com/p/chromium/issues/detail?id=48107
+
+Keydown event under Windows doesn't return correct keyIdentifier for non-US keyboard layout.
+"48111":http://code.google.com/p/chromium/issues/detail?id=48111
