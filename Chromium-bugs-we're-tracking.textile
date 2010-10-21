@@ -44,3 +44,6 @@ When we support running on pages with the file:// protocol, note that Chrome onl
 
 Content scripts do not have access to a page's iframes. This would probably make support for iframes easier:
 "20773":http://code.google.com/p/chromium/issues/detail?id=20773
+
+execCommand("Copy") broken within content scripts
+"55188":http://code.google.com/p/chromium/issues/detail?id=55188
