@@ -1,7 +1,5 @@
 # Emacs
 
-Multistep shortcuts aren't supported.
-
     map <c-n> scrollDown
     map <c-p> scrollUp
     map <c-b> scrollLeft
