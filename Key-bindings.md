@@ -10,6 +10,8 @@
     map <a-w> copyCurrentUrl
     map <c-k> copyCurrentUrl
     map <c-s> enterFindMode
+    map <c-x>o nextTab
+    map <c-x>0 removeTab
 
 Also these:
 
