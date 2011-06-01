@@ -8,6 +8,8 @@ Add the ability to manipulate the clipboard from content scripts or background p
 (this is required so we can implement "yy", to yank the current page's URL to the clipboard)
 "28941":http://code.google.com/p/chromium/issues/detail?id=28941
 
+**NOTE** This has been resolved, finally. We can implement yy more cleanly than we do today, and we can implement "open new tab with contents of clipboard".
+
 Content scripts on view-source: pages
 "30516":http://code.google.com/p/chromium/issues/detail?id=30516
 
