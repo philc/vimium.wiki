@@ -46,3 +46,9 @@ Content scripts do not have access to a page's iframes. This would probably make
 
 execCommand("Copy") broken within content scripts
 "55188":http://code.google.com/p/chromium/issues/detail?id=55188
+
+
+**Vomnibar related:**
+
+An API to access a user's search engines, so we can implement the "keyword"[tab] search UX that Chrome's omnibar offers.
+"70700":http://code.google.com/p/chromium/issues/detail?id=70700
