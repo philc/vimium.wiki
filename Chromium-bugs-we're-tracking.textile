@@ -47,6 +47,9 @@ Content scripts do not have access to a page's iframes. This would probably make
 execCommand("Copy") broken within content scripts
 "55188":http://code.google.com/p/chromium/issues/detail?id=55188
 
+New tab page overrides cannot be toggled via preferences
+"136111":https://code.google.com/p/chromium/issues/detail?id=136111
+"136112":https://code.google.com/p/chromium/issues/detail?id=136112
 
 **Vomnibar related:**
 
