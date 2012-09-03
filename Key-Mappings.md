@@ -5,7 +5,7 @@ To use any one of these mappings, copy their list of `map` commands and and past
 
 # <a id='emacs'></a>Emacs
 
-Contributed by (@lorensr)[https://github.com/lorensr].
+Contributed by [@lorensr](https://github.com/lorensr).
 
     map <c-n> scrollDown
     map <c-p> scrollUp
