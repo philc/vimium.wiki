@@ -5,6 +5,8 @@ To use any one of these mappings, copy their list of `map` commands and and past
 
 # <a id='emacs'></a>Emacs
 
+Contributed by (@lorensr)[https://github.com/lorensr].
+
     map <c-n> scrollDown
     map <c-p> scrollUp
     map <c-b> scrollLeft
@@ -26,6 +28,8 @@ Also these:
 but this very well might not parse correctly. I didn't test them since they work by default in Chrome on a Mac.
 
 # <a id='russian'></a>Russian Language Keyboards
+
+Contributed by [@pletinsky](https://github.com/pletinsky).
 
     map  ? showHelp
     map  о scrollDown
