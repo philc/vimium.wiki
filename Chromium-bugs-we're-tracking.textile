@@ -52,7 +52,7 @@ New tab page overrides cannot be toggled via preferences
 "136112":https://code.google.com/p/chromium/issues/detail?id=136112
 
 Broken scrollHeight:
-"110149": http://code.google.com/p/chromium/issues/detail?id=110149
+"110149":http://code.google.com/p/chromium/issues/detail?id=110149
 
 **Vomnibar related:**
 
