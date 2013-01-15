@@ -1,0 +1,3 @@
+= Undocumented, but very useful feature(s)
+
+One can prepend a count in order to repeat a command.  E.g., +3K+ executes the nextTab three times.
