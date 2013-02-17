@@ -2,6 +2,7 @@ To use any one of these mappings, copy their list of `map` commands and and past
 
 * [Emacs](#emacs)
 * [Russian](#russian)
+* [Bulgarian](#bulgarian)
 
 # <a id='emacs'></a>Emacs
 
@@ -93,3 +94,72 @@ Contributed by [@pletinsky](https://github.com/pletinsky).
     map  И Vomnibar.activateBookmarksInNewTab
 
     map  па nextFrame
+
+# <a id='bulgarian'></a>Bulgarian Language Keyboards
+
+Contributed by [@chpet](https://github.com/chpet).
+
+    map  Б showHelp
+    map  т scrollDown
+    map  н scrollUp
+    map  г scrollLeft
+    map  в scrollRight
+    map  жж scrollToTop
+    map  Ж scrollToBottom
+    map  юГ scrollToLeft
+    map  юВ scrollToRight
+    map  <с-е> scrollDown
+    map  <с-щ> scrollUp
+
+    map  а scrollPageDown
+    map  к scrollPageUp
+    map  и reload
+    map  жя toggleViewSource
+
+    map  с enterInsertMode
+
+    map  Г goBack
+    map  В goForward
+    map  жк goUp
+
+    map  жс focusInput
+
+    map  о     LinkHints.activateMode
+    map  О     LinkHints.activateModeToOpenInNewTab
+    map  <ь-о> LinkHints.activateModeWithQueue
+
+    map  б enterFindMode
+    map  х performFind
+    map  Х performBackwardsFind
+
+    map  цц goPrevious
+    map  ;; goNext
+
+    map  щщ copyCurrentUrl
+    map  що LinkHints.activateModeToCopyLinkUrl
+
+    map  з openCopiedUrlInCurrentTab
+    map  З openCopiedUrlInNewTab
+
+    map  Н nextTab
+    map  Т previousTab
+    map  жш nextTab
+    map  жШ previousTab
+    map  ж0 firstTab
+    map  ж"; lastTab
+
+    map  ш createTab
+    map  й removeTab
+    map  Й restoreTab
+
+    map  д Vomnibar.activate
+    map  Д Vomnibar.activateInNewTab
+
+    map  Ш Vomnibar.activateTabSelection
+
+    map  ф Vomnibar.activateBookmarks
+    map  Ф Vomnibar.activateBookmarksInNewTab
+
+    map  жо nextFrame
+    map  п  Marks.activateCreateMode
+    map  `  Marks.activateGotoMode
