@@ -1,8 +1,8 @@
 To use any one of these mappings, copy their list of `map` commands and and paste it to _Vimium Options_ -> _Advanced Options_ -> _Custom Key mappings_.
 
 * [Emacs](#emacs)
-* [Russian](#russian)
-* [Bulgarian](#bulgarian)
+* [Russian](#russian-language-keyboards)
+* [Bulgarian](#bulgarian-language-keyboards)
 
 # <a id='emacs'></a>Emacs
 
