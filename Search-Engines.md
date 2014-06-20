@@ -3,6 +3,7 @@ The syntax is like follows, where keyword is the keyword that you use to call th
 
 ```
 keyword: www.google.com?q=%s
+# comments are lines that start with a # on them
 ```
 calling syntax for the above example would be `keyword my_search_term` which would resolve to `www.google.com?q=my_search_term`.
 
