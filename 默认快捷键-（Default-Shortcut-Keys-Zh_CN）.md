@@ -20,10 +20,10 @@ Time: 2014.08.12 23:15
     l	:	Scroll right						向右滚动
     gg	:	Scroll to the top of the page		跳转到页面顶部
     G	:	Scroll to the bottom of the page	跳转到页面底部
-    d	:	Scroll a page down				向下滚动半个屏幕，相当与 PageDown
-    u	:	Scroll a page up				向上滚动半个屏幕，相当与 PageUp
-    r	:	Reload the page							刷新页面
-    gs	:	View page source						查看网页源码
+    d	:	Scroll a page down					向下滚动半个屏幕，相当与 PageDown
+    u	:	Scroll a page up					向上滚动半个屏幕，相当与 PageUp
+    r	:	Reload the page						刷新页面
+    gs	:	View page source					查看网页源码
     yy	:	Copy the current URL to the clipboard			拷贝当前页面的URL到剪贴板
     yf	:	Copy a link URL to the clipboard			拷贝页面中的某个URL到剪贴板
     p	:	Open the clipboard's URL in the current tab			将剪贴板中的URL在当前标签页打开
