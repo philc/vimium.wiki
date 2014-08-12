@@ -27,7 +27,7 @@ Time: 2014.08.12 23:15
     yy	:	Copy the current URL to the clipboard	拷贝当前页面的URL到剪贴板
     yf	:	Copy a link URL to the clipboard		拷贝页面中的某个URL到剪贴板
     p	:	Open the clipboard's URL in the current tab		
-将剪贴板中的URL在当前标签页打开
+    将剪贴板中的URL在当前标签页打开
     P	:	Open the clipboard's URL in a new tab			
 将剪贴板中的URL在一个新的标签页中打开
 i	:	Enter insert mode						插入模式，此时按 Esc 可以回到命令模式
