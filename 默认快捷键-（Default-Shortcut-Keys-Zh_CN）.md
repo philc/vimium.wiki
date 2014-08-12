@@ -14,28 +14,29 @@ Time: 2014.08.12 23:15
 
 **Navigating the page**	**页面导航**
 
-To use any one of these mappings, copy their list of `map` commands and and paste it to _Vimium Options_ -> _Advanced Options_ -> _Custom Key mappings_.
-
-* [Emacs](#emacs)
-* [Russian](#russian-language-keyboards)
-* [Bulgarian](#bulgarian-language-keyboards)
-
-# <a id='emacs'></a>Emacs
-
-Contributed by [@lorensr](https://github.com/lorensr).
-
-    map <c-n> scrollDown
-    map <c-p> scrollUp
-    map <c-b> scrollLeft
-    map <c-f> scrollRight
-    map <c-v> scrollFullPageDown
-    map <a-v> scrollFullPageUp
-    map <c-w> copyCurrentUrl
-    map <a-w> copyCurrentUrl
-    map <c-k> copyCurrentUrl
-    map <c-s> enterFindMode
-    map <c-x>o nextTab
-    map <c-x>0 removeTab
+    j, <c-e>:	Scroll down							向下滚动，<c-e>指的是ctrl+e
+k, <c-y>:	Scroll up							向上滚动，<c-y>指的是ctrl+y
+h	:	Scroll left							向左滚动
+l	:	Scroll right							向右滚动
+gg	:	Scroll to the top of the page					跳转到页面顶部
+G	:	Scroll to the bottom of the page				跳转到页面底部
+d	:	Scroll a page down						向下滚动半个屏幕，相当与 PageDown
+u	:	Scroll a page up						向上滚动半个屏幕，相当与 PageUp
+r	:	Reload the page							刷新页面
+gs	:	View page source						查看网页源码
+yy	:	Copy the current URL to the clipboard				拷贝当前页面的URL到剪贴板
+yf	:	Copy a link URL to the clipboard				拷贝页面中的某个URL到剪贴板
+p	:	Open the clipboard's URL in the current tab			将剪贴板中的URL在当前标签页打开
+P	:	Open the clipboard's URL in a new tab				将剪贴板中的URL在一个新的标签页中打开
+i	:	Enter insert mode						插入模式，此时按 Esc 可以回到命令模式
+f	:	Open a link in the current tab					将当前页面中的某个URL在当前标签页打开
+F	:	Open a link in a new tab					将当前页面中的某个URL在新的标签页打开
+o	:	Open URL, bookmark, or history entry				在当前标签页打开一个网址、书签或者历史记录，或者是搜索一个关键字
+O	:	Open URL, bookmark, history entry, in a new tab			在新的标签页打开一个网址、书签或者历史记录，或者是搜索一个关键字
+T	:	Search through your open tabs					搜索打开的标签页的网址或者网页标题中的关键字，实现标签页的跳转
+b	:	Open a bookmark							在当前标签页打开一个书签
+B	:	Open a bookmark in a new tab					在新的标签页打开一个书签
+gf	:	Cycle forward to the next frame on the page			循环到当前页面的下一个框层
 
 `j, <c-e>:	Scroll down							向下滚动，<c-e>指的是ctrl+e
 k, <c-y>:	Scroll up							向上滚动，<c-y>指的是ctrl+y
