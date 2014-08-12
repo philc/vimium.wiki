@@ -2,7 +2,8 @@
 The following are the default shortcut keys in simplified Chinese.
 
 编辑：小柯           
-Editor:geekxiaoke 
+Editor:geekxiaoke
+ 
 时间：2014.08.12 23:15
 Time:2014.08.12 23:15
 
