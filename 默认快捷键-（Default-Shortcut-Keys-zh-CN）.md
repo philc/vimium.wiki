@@ -1,3 +1,5 @@
+
+***
 以下是默认快捷键的简体中文翻译。
 The following are the default shortcut keys in simplified Chinese.
 编辑：小柯           
