@@ -17,7 +17,7 @@ Time: 2014.08.12 23:15
     j, <c-e>:	Scroll down				向下滚动，<c-e>指的是ctrl+e
     k, <c-y>:	Scroll up				向上滚动，<c-y>指的是ctrl+y
 
-h	:	Scroll left							向左滚动
+  h	:	Scroll left							向左滚动  
 l	:	Scroll right							向右滚动
 gg	:	Scroll to the top of the page					跳转到页面顶部
 G	:	Scroll to the bottom of the page				跳转到页面底部
