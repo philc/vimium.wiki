@@ -24,7 +24,7 @@ Time: 2014.08.12 23:15
     u	:	Scroll a page up					向上滚动半个屏幕，相当与 PageUp
     r	:	Reload the page						刷新页面
     gs	:	View page source					查看网页源码
-    yy	:	Copy the current URL to the clipboard		拷贝当前页面的URL到剪贴板
+    yy	:	Copy the current URL to the clipboard	拷贝当前页面的URL到剪贴板
     yf	:	Copy a link URL to the clipboard		拷贝页面中的某个URL到剪贴板
     p	:	Open the clipboard's URL in the current tab			将剪贴板中的URL在当前标签页打开
 P	:	Open the clipboard's URL in a new tab				将剪贴板中的URL在一个新的标签页中打开
