@@ -1,6 +1,6 @@
 For basic usage, please refer to our [README](https://github.com/philc/vimium#vimium---the-hackers-browser).
 
-* [Frequently Asked Questions (FAQ)](https://github.com/philc/vimium/wiki/FAQ)
+[Frequently Asked Questions (FAQ)](https://github.com/philc/vimium/wiki/FAQ)
 
 ## Tips for Power Users
 
