@@ -13,6 +13,30 @@ Time: 2014.08.12 23:15
 ***
 
 **Navigating the page**	**页面导航**
+
+To use any one of these mappings, copy their list of `map` commands and and paste it to _Vimium Options_ -> _Advanced Options_ -> _Custom Key mappings_.
+
+* [Emacs](#emacs)
+* [Russian](#russian-language-keyboards)
+* [Bulgarian](#bulgarian-language-keyboards)
+
+# <a id='emacs'></a>Emacs
+
+Contributed by [@lorensr](https://github.com/lorensr).
+
+    map <c-n> scrollDown
+    map <c-p> scrollUp
+    map <c-b> scrollLeft
+    map <c-f> scrollRight
+    map <c-v> scrollFullPageDown
+    map <a-v> scrollFullPageUp
+    map <c-w> copyCurrentUrl
+    map <a-w> copyCurrentUrl
+    map <c-k> copyCurrentUrl
+    map <c-s> enterFindMode
+    map <c-x>o nextTab
+    map <c-x>0 removeTab
+
 `j, <c-e>:	Scroll down							向下滚动，<c-e>指的是ctrl+e
 k, <c-y>:	Scroll up							向上滚动，<c-y>指的是ctrl+y
 h	:	Scroll left							向左滚动
