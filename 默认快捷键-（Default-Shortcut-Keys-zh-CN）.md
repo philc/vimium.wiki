@@ -11,8 +11,8 @@ Editor: geekxiaoke
 Time: 2014.08.12 23:15
 
 **Navigating the page**	**页面导航**
-* j, &lt;c-e&gt;:Scroll down  向下滚动，&lt;c-e&gt;指的是ctrl+e
-* k, <c-y>:Scroll up    向上滚动，<c-y>指的是ctrl+y
+* j, &lt;c-e&gt;:Scroll down     向下滚动，&lt;c-e&gt;指的是ctrl+e
+* k, &lt;c-y&gt;:Scroll up    向上滚动，&lt;c-y&gt;指的是ctrl+y
 * h:Scroll left		向左滚动
 * l:Scroll right	向右滚动
 gg	:	Scroll to the top of the page					跳转到页面顶部
