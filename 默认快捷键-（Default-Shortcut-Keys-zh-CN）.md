@@ -1,10 +1,11 @@
 以下是默认快捷键的简体中文翻译。
 The following are the default shortcut keys in simplified Chinese.
-编辑：小柯           时间：2014.08.12 23:15
-Edit by geekxiaoke Time:2014.08.12 23:15
+编辑：小柯           
+Edit by geekxiaoke 
+时间：2014.08.12 23:15
+Time:2014.08.12 23:15
 
-===================								========
-Navigating the page								页面导航
+**Navigating the page**	**页面导航**
 ===================								========
 j, <c-e>:	Scroll down							向下滚动，<c-e>指的是ctrl+e
 k, <c-y>:	Scroll up							向上滚动，<c-y>指的是ctrl+y
