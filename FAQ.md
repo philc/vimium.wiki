@@ -4,6 +4,10 @@ Click on the Vimium icon in your Chrome's toolbar. From there you can permanentl
 
 You can also view and edit all of the sites which Vimium has been excluded for. See your Vimium's Options Page in chrome://extensions.
 
+### Can Vimium focus Chrome's Omnibox for me?
+
+Unfortunately this [isn't supported](http://stackoverflow.com/questions/5103218/goolge-chrome-extensions-set-focus-to-omnibar) by Chrome's extension API. However, Vimium has its own implementation of the Omnibox (called the Vomnibar) which is chock-full of hotkey goodness. Hit `o` to access it.
+
 ### Why does Vimium have its own Vomnibar/Omnibox?
 
 The Omnibox is the URL box in Chrome. It's super handy, but you can't access it using Vimium's shortcuts. This is due to a limitation in Chrome's extension API. We can't script Chrome's omnibox in any way. In fact, we can't even focus/unfocus it programmatically.
