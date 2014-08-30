@@ -28,6 +28,10 @@ Also these:
 
 but this very well might not parse correctly. I didn't test them since they work by default in Chrome on a Mac.
 
+---
+
+:bulb: **See also:** [full set of Emacs-style key bindings for Vimium](https://gist.github.com/jaswsinc/c27a2e84c49105a41df6) by [@jaswsinc](https://github.com/jaswsinc)
+
 # <a id='russian'></a>Russian Language Keyboards
 
 Contributed by [@pletinsky](https://github.com/pletinsky).
