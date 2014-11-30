@@ -4,18 +4,20 @@ Maintainer's guide
 Vimium design goals
 -------------------
 
-The core UX goal is to make it easy to navigate the web using just the keyboard. When people first start using Vimium, this is an incredibly powerful workflow improvement, and it makes them feel awesome. And it turns out that Vimium is applicable to a huge, broad population of people, not just users of Vim.
+When contributing to Vimium it's helpful to know what we're optimizing for.
 
-An important secondary UX goal is to make Vimium approachable. Many of Vimium's users have never used Vim before (about 1 in 5 app store reviews say as much), and most people have been using browsers for a long time and have strong workflow habits. So it's important that Vimium feels like a natural (and powerful) extension to Chrome, and not something foreign.
+The core goal is to make it easy to navigate the web using just the keyboard. When people first start using Vimium, it provides an incredibly powerful workflow improvement and it makes them feel awesome. And it turns out that Vimium is applicable to a huge, broad population of people, not just users of Vim.
 
-In this way, Vimium shines. It's approachable today because:
+A secondary goal is to make Vimium approachable, or in other words, to minimize the barriers which will prevent a new user from feeling awesome. Many of Vimium's users have haven't used Vim before (about 1 in 5 app store reviews say this), and most people have strong web browsing habits forged from years of browsing that they rely on. Given that, it's important that Vimium feels like a natural addition to Chrome which doesn't break their current browsing habits.
+
+In some ways, making software approachable is even harder than just enabling the core use case. But in this area, Vimium really shines. It's approachable today because:
 
 1. It's simple to understand (even if you're not very familiar with Vim). The Vimium video shows you all you need to know to start using Vimium and feel awesome.
-2. The core feature set works in almost all cases in Chrome and on all sites, so users can just trust Vimium to work.
+2. The core feature set works in almost all cases on all sites, so Vimium feels reliable.
 3. Requires no configuration before it's useful.
-4. Doesn't drastically change the way Chrome looks or behaves. You can transition into using Vimium piecemeal; you don't need to jump all-in from the start.
-5. The core feature and documentation aren't overwhelming. This is easy to degrade as we evolve Vimium, so it requires active effort to maintain this feel.
-6. The code is relatively simple and easy to jump into, so we get lots of pull requests.
+4. Doesn't drastically change the way Chrome looks or behaves. You can transition into using Vimium piecemeal; you don't need to jump in whole-hog from the start.
+5. The core feature set isn't overwhelming. This is easy to degrade as we evolve Vimium, so it requires active effort to maintain this feel.
+6. Developers find the code is relatively simple and easy to jump into, so we have an active dev community.
 
 Process for handling tickets and pull requests
 ----------------------------------------------
