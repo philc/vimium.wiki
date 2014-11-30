@@ -4,9 +4,9 @@ Maintainer's guide
 Vimium design goals
 -------------------
 
-The core UX goal is to make it easy to navigate the web using just the keyboard. This is an incredibly powerful workflow improvement for people when they first start using Vimium, and it makes them feel awesome. Somewhat surprisingly, Vimium is applicable to a huge, broad population of people, not just existing Vim users.
+The core UX goal is to make it easy to navigate the web using just the keyboard. When people first start using Vimium, this is an incredibly powerful workflow improvement, and it makes them feel awesome. And it turns out that Vimium is applicable to a huge, broad population of people, not just users of Vim.
 
-An important secondary UX goal is to make Vimium approachable and Chrome-like. Many of Vimium's users have never used Vim before (every 5th review in the app store says as much), and most people have been using browsers for a long time and have strong workflow habits. So it's important that Vimium feels like a powerful-but-natural extension to Chrome, and not something foreign.
+An important secondary UX goal is to make Vimium approachable. Many of Vimium's users have never used Vim before (about 1 in 5 app store reviews say as much), and most people have been using browsers for a long time and have strong workflow habits. So it's important that Vimium feels like a natural (and powerful) extension to Chrome, and not something foreign.
 
 In this way, Vimium shines. It's approachable today because:
 
