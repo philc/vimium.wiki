@@ -1,1 +1,7 @@
-One can prepend a count in order to repeat a command, e.g., 3K executes the nextTab three times.
+### Prefix Count Arguments
+
+As in vim, many Vimium commands accept a prefix *count* argument.  For example, `K` moves one tab to the right, so `3K` moves three tabs to the right.
+
+### Searching Bookmarks by Folder
+
+When the Vomnibar is in bookmark mode, you can search for bookmarks by folder.  Just include `/` in your query, and it will be matched against your bookmark folders.
