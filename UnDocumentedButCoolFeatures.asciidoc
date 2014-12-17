@@ -1,3 +1,12 @@
+### Recently-Visited Tabs
+
+When the Vomnibar is in tabs mode (bound to `T` by default), tabs are ordered by recency.  So:
+
+- `T` `Enter` takes you to your most recently visited tab.
+- `T` `Tab` `Enter` takes you to your second most recently visited tab.
+
+And so on.
+
 ### Prefix Count Arguments
 
 As in vim, many Vimium commands accept a prefix *count* argument.  For example, `K` moves one tab to the right, so `3K` moves three tabs to the right.
