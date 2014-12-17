@@ -26,3 +26,7 @@ If the list of excluded keys is *not empty*, then Vimium is only partially disab
 In this case, Vimium is enabled as normal, except for the five listed keys.  These are passed through to the underlying page.  So, here, we're using GMails native `j`/`k` bindings, and GMails native help screen (`?`).
 
 You can quickly change your excluded keys using the Vimium page popup.
+
+### URL Patterns
+
+Every exclusion rule has a URL pattern.  Patterns are [Javascript regular expressions](http://www.w3schools.com/jsref/jsref_obj_regexp.asp).  In addition, `*` is replaced with `.*` -- so it matches any sequence of zero or more characters.
