@@ -6,7 +6,7 @@ You have three options...
 
 In *insert mode*, Vimium bindings are disabled, and all keystrokes  (except `Escape`) are passed through to the underlying page. Enter *insert mode* with `i`, and leave *insert mode* with `Escape`.
 
-### Disable Vimium Entirely on a Site
+### Disable Vimium Wholly on a Site
 
 Vimium implements exclusion rules.  These control how a when Vimium is enabled.  You can edit your exclusion rules on the Vimium options page or in the Vimium page popup.Each exclusion rule consists of two parts: a URL pattern and a list of excluded keys.
 
@@ -23,7 +23,7 @@ If the list of excluded keys is *not empty*, then Vimium is only partially disab
     https?://mail.google.com/*
     ?jk
 
-In this case, Vimium is enabled as normal, except for the five listed keys.  These are passed through to the underlying page.  So, here, we're using GMails native `j`/`k` bindings, and GMails native help screen (`?`).
+In this case, Vimium is enabled as normal, except for the three listed keys.  These are passed through to the underlying page.  Here, we're using GMails native `j`/`k` bindings, and GMails native help screen (`?`).
 
 You can quickly change your excluded keys using the Vimium page popup.
 
