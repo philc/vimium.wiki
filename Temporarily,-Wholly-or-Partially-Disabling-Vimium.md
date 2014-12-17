@@ -29,4 +29,4 @@ You can quickly change your excluded keys using the Vimium page popup.
 
 ### URL Patterns
 
-Every exclusion rule has a URL pattern.  Patterns are [Javascript regular expressions](http://www.w3schools.com/jsref/jsref_obj_regexp.asp).  In addition, `*` is replaced with `.*` -- so it matches any sequence of zero or more characters.
+URL patterns are [Javascript regular expressions](http://www.w3schools.com/jsref/jsref_obj_regexp.asp).  In addition, `*` is replaced with `.*` -- so it matches any sequence of zero or more characters.
