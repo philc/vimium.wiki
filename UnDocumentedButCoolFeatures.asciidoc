@@ -14,3 +14,7 @@ As in vim, many Vimium commands accept a prefix *count* argument.  For example, 
 ### Searching Bookmarks by Folder
 
 When the Vomnibar is in bookmark mode, you can search for bookmarks by folder.  Just include `/` in your query, and it will be matched against your bookmark folders.
+
+### Smooth Scrolling
+
+If you use smooth scrolling, then press-and-hold `j` or `k` smooth scrolls the page down or up.   If you find the speed too slow or too fast, then increase or decrease the _Scroll step size_ setting on the options page.
