@@ -4,23 +4,25 @@ You have three options...
 
 ### Insert Mode (Temporarily Disabling Vimium)
 
-In *insert mode*, Vimium bindings are disabled, and all keystrokes  (except `Escape`) are passed through to the underlying page:
-- Enter *insert mode* with `i`.
-- Leave *insert mode* with `Escape`.
+In *insert mode*, Vimium bindings are disabled, and all keystrokes  (except `Escape`) are passed through to the underlying page. Enter *insert mode* with `i`, and leave *insert mode* with `Escape`.
 
 ### Disable Vimium Entirely on a Site
 
-Vimium implements exclusion rules.  These control how a when Vimium is enabled.  You can edit your exclusion rules on the Vimium options page.
+Vimium implements exclusion rules.  These control how a when Vimium is enabled.  You can edit your exclusion rules on the Vimium options page or in the Vimium page popup.Each exclusion rule consists of two parts: a URL pattern and a list of excluded keys.
 
-Each exclusion rule consists of two parts: a URL pattern and a list of excluded keys.  If the list of excluded keys is empty, then Vimium is wholly disabled on sites matching the URL pattern.
-
-For example, the pattern might be:
+If the list of excluded keys is *empty*, then Vimium is wholly disabled on sites matching the URL pattern; for example:
 
     https?://mail.google.com/*
 
-In this case, Vimium is wholly disabled on GMail.  See below for more information on how to write patterns.
+In this case, Vimium is wholly disabled on GMail.
 
 ### Disable Vimium Partially on a Site
 
-If the list of excluded keys is *not* empty, then Vimium is only partially disabled.  Here's an example:
+If the list of excluded keys is *not empty*, then Vimium is only partially disabled; for example:
 
+    https?://mail.google.com/*
+    ?jk
+
+In this case, Vimium is enabled as normal, except for the five listed keys.  These are passed through to the underlying page.  So, here, we're using GMails native `j`/`k` bindings, and GMails native help screen (`?`).
+
+You can quickly change your excluded keys using the Vimium page popup.
