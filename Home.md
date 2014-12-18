@@ -5,6 +5,7 @@ For basic usage, please refer to our [README](https://github.com/philc/vimium#vi
 ## Tips for Power Users
 
 * Using [find mode](https://github.com/philc/vimium/wiki/Find-Mode)
-* [Alternative key mappings](https://github.com/philc/vimium/wiki/Key-Mappings)
-* [Adding and managing custom search engines](https://github.com/philc/vimium/wiki/Search-Engines)
-* [Partially, wholly or temporarily disabling Vimium](https://github.com/philc/vimium/wiki/Disabling-Vimium)
+* Alternative [key mappings](https://github.com/philc/vimium/wiki/Key-Mappings)
+* Adding and managing [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines)
+* Partially, wholly or temporarily [disabling Vimium](https://github.com/philc/vimium/wiki/Disabling-Vimium)
+* Miscellaneous [tips and tricks](https://github.com/philc/vimium/wiki/Tips-and-Tricks)
