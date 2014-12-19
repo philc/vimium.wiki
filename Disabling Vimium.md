@@ -4,7 +4,7 @@ You have three options...
 
 ### Partially Disable Vimium on a Site
 
-Vimium implements exclusion rules.  These control how a when Vimium is enabled.  You can edit your exclusion rules on the Vimium options page or in the Vimium page popup.  Each exclusion rule consists of two parts: a _URL pattern_ and a _list of excluded keys_.
+Vimium implements exclusion rules.  These control how and when Vimium is enabled.  You can edit your exclusion rules on the Vimium options page or in the Vimium page popup.  Each exclusion rule consists of two parts: a _URL pattern_ and a _list of excluded keys_.
 
 If the list of excluded keys is _not empty_, then Vimium is partially disabled; for example:
 
