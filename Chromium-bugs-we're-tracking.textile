@@ -2,11 +2,13 @@ h3. Key handling
 
 h5. "48107":http://code.google.com/p/chromium/issues/detail?id=48107 Different keydown event behavior between Windows and OS X
 
+_Closed Aug 2012. Status: *IceBox*_
 
 h5. "48111":http://code.google.com/p/chromium/issues/detail?id=48111 Keydown event under Windows doesn't return correct keyIdentifier for non-US keyboard layout.
 
-
 h5. "27702":http://code.google.com/p/chromium/issues/detail?id=27702 Ability to add global keyboard shortcuts (without using a content script).
+
+_Closed Jan 2013. Status: *Fixed*_
 
 Right now Previous / Next Tab does not work if the content scripts haven't loaded, which is annoying.
 
@@ -14,14 +16,20 @@ h3. Clipboard manipulation
 
 h5. "28941":http://code.google.com/p/chromium/issues/detail?id=28941 Add the ability to manipulate the clipboard from content scripts or background pages
 
+_Closed May 2011. Status: *WontFix*_
+
 (this is required so we can implement "yy", to yank the current page's URL to the clipboard)
 **NOTE** This has been resolved, finally. We can implement yy more cleanly than we do today, and we can implement "open new tab with contents of clipboard".
 
 h5. "55188":http://code.google.com/p/chromium/issues/detail?id=55188 execCommand("Copy") broken within content scripts
 
+_Closed Oct 2010. Status: *WontFix*_
+
 h3. Simulating user-generated events
 
 h5. "27048":http://code.google.com/p/chromium/issues/detail?id=27048 Javascript: initKeyboardEvent has no effect
+
+_Closed Feb 2013. Status: *Invalid*_
 
 It may be possible to trigger the native find dialog programmatically by using something like
 
@@ -33,6 +41,9 @@ However, I can't run this experiment because event.metaKey is always false, I be
 
 h5. "32350":http://code.google.com/p/chromium/issues/detail?id=32350 Simulated links made from content scripts trigger the popup blocker. This is the root cause of #26.
 
+_Closed Sep 2010. Status: *Duplicate* of "54768":https://code.google.com/p/chromium/issues/detail?id=54768.
+Issue "54768":https://code.google.com/p/chromium/issues/detail?id=54768 Closed Sep 2010. Status: *Fixed*_
+
 h5. "14737":http://code.google.com/p/chromium/issues/detail?id=14737 When restoring tabs, we don't preserve Chrome's tab order or history. Here is a feature request for Chrome to give us an API to hook into their tab reopening system, which would solve both issues for us.
 
 h3. Content Script Injection
@@ -40,16 +51,18 @@ h3. Content Script Injection
 h5. "30516":http://code.google.com/p/chromium/issues/detail?id=30516 Content scripts on view-source: pages
 
 h5. "12082":http://code.google.com/p/chromium/issues/detail?id=12082 Content scripts doesn't work on image-view pages
+
 Content scripts don't run on non-html (images). Issue #99.
 
 h5. "32619":http://code.google.com/p/chromium/issues/detail?id=32619 document_start is not run on raw data URLs (like images and text)
+
 Content scripts don't run on non-html (images). Issue #99.
 
 h3. Cross-frame content script access
 
 h5. "20773":https://code.google.com/p/chromium/issues/detail?id=20773 Content scripts are unable to access window.frames[i].
 
-h5. "20773":http://code.google.com/p/chromium/issues/detail?id=20773 Content scripts do not have access to a page's iframes.
+_Closed Aug 2013. Status: *Fixed*_
 
 This would make interactions between iframes easier.
 
@@ -58,6 +71,8 @@ h3. New tab page
 h5. "136111":https://code.google.com/p/chromium/issues/detail?id=136111 New tab page override cannot be toggled via extension options
 
 h5. "136112":https://code.google.com/p/chromium/issues/detail?id=136112 Multiple extensions with NTP overrides silently disrupt each other's behavior
+
+_Closed Jul 2012. Status: *WontFix*_
 
 h3. Miscellaneous issues
 
