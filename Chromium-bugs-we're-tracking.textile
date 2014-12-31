@@ -1,72 +1,73 @@
 h3. Key handling
 
-Different keydown event behavior between Windows and OS X
-"48107":http://code.google.com/p/chromium/issues/detail?id=48107
+h5. "48107":http://code.google.com/p/chromium/issues/detail?id=48107 Different keydown event behavior between Windows and OS X
 
-Keydown event under Windows doesn't return correct keyIdentifier for non-US keyboard layout.
-"48111":http://code.google.com/p/chromium/issues/detail?id=48111
 
-Ability to add global keyboard shortcuts (without using a content script). Right now Previous / Next Tab does not work if the content scripts haven't loaded, which is annoying.
-"27702":http://code.google.com/p/chromium/issues/detail?id=27702
+h5. "48111":http://code.google.com/p/chromium/issues/detail?id=48111 Keydown event under Windows doesn't return correct keyIdentifier for non-US keyboard layout.
+
+
+h5. "27702":http://code.google.com/p/chromium/issues/detail?id=27702 Ability to add global keyboard shortcuts (without using a content script).
+
+Right now Previous / Next Tab does not work if the content scripts haven't loaded, which is annoying.
 
 h3. Clipboard manipulation
 
-Add the ability to manipulate the clipboard from content scripts or background pages
-(this is required so we can implement "yy", to yank the current page's URL to the clipboard)
-"28941":http://code.google.com/p/chromium/issues/detail?id=28941
+h5. "28941":http://code.google.com/p/chromium/issues/detail?id=28941 Add the ability to manipulate the clipboard from content scripts or background pages
 
+(this is required so we can implement "yy", to yank the current page's URL to the clipboard)
 **NOTE** This has been resolved, finally. We can implement yy more cleanly than we do today, and we can implement "open new tab with contents of clipboard".
 
-execCommand("Copy") broken within content scripts
-"55188":http://code.google.com/p/chromium/issues/detail?id=55188
+h5. "55188":http://code.google.com/p/chromium/issues/detail?id=55188 execCommand("Copy") broken within content scripts
 
 h3. Simulating user-generated events
 
-Javascript: initKeyboardEvent has no effect
+h5. "27048":http://code.google.com/p/chromium/issues/detail?id=27048 Javascript: initKeyboardEvent has no effect
+
 It may be possible to trigger the native find dialog programmatically by using something like
-event=document.createEvent("KeyboardEvent");
+
+bc. event=document.createEvent("KeyboardEvent");
 event.initKeyboardEvent("keydown", true, true, null, "U+0046", 0, "accel"); // 046 is F; accel = meta
 document.body.dispatchEvent(event);
 
 However, I can't run this experiment because event.metaKey is always false, I believe because of this bug:
-"27048":http://code.google.com/p/chromium/issues/detail?id=27048
 
-Simulated links made from content scripts trigger the popup blocker. This is the root cause of #26.
-"32350":http://code.google.com/p/chromium/issues/detail?id=32350
+h5. "32350":http://code.google.com/p/chromium/issues/detail?id=32350 Simulated links made from content scripts trigger the popup blocker. This is the root cause of #26.
 
-When restoring tabs, we don't preserve Chrome's tab order or history. Here is a feature request for Chrome to give us an API to hook into their tab reopening system, which would solve both issues for us.
-"14737":http://code.google.com/p/chromium/issues/detail?id=14737
+h5. "14737":http://code.google.com/p/chromium/issues/detail?id=14737 When restoring tabs, we don't preserve Chrome's tab order or history. Here is a feature request for Chrome to give us an API to hook into their tab reopening system, which would solve both issues for us.
 
 h3. Content Script Injection
 
-Content scripts on view-source: pages
-"30516":http://code.google.com/p/chromium/issues/detail?id=30516
+h5. "30516":http://code.google.com/p/chromium/issues/detail?id=30516 Content scripts on view-source: pages
 
+h5. "12082":http://code.google.com/p/chromium/issues/detail?id=12082 Content scripts doesn't work on image-view pages
 Content scripts don't run on non-html (images). Issue #99.
-"12082":http://code.google.com/p/chromium/issues/detail?id=12082
-"32619":http://code.google.com/p/chromium/issues/detail?id=32619
+
+h5. "32619":http://code.google.com/p/chromium/issues/detail?id=32619 document_start is not run on raw data URLs (like images and text)
+Content scripts don't run on non-html (images). Issue #99.
+
 h3. Cross-frame content script access
 
-Content scripts are unable to access window.frames[i].
-"20773":https://code.google.com/p/chromium/issues/detail?id=20773
+h5. "20773":https://code.google.com/p/chromium/issues/detail?id=20773 Content scripts are unable to access window.frames[i].
 
-Content scripts do not have access to a page's iframes. This would probably make support for iframes easier:
-"20773":http://code.google.com/p/chromium/issues/detail?id=20773
+h5. "20773":http://code.google.com/p/chromium/issues/detail?id=20773 Content scripts do not have access to a page's iframes.
+
+This would make interactions between iframes easier.
+
+h3. New tab page
+
+h5. "136111":https://code.google.com/p/chromium/issues/detail?id=136111 New tab page override cannot be toggled via extension options
+
+h5. "136112":https://code.google.com/p/chromium/issues/detail?id=136112 Multiple extensions with NTP overrides silently disrupt each other's behavior
 
 h3. Miscellaneous issues
 
-New tab page overrides cannot be toggled via preferences
-"136111":https://code.google.com/p/chromium/issues/detail?id=136111
-"136112":https://code.google.com/p/chromium/issues/detail?id=136112
+h5. "110149":http://code.google.com/p/chromium/issues/detail?id=110149 scrollHeight is broken for nodes with pseudo-elements of height 0
 
-Broken scrollHeight:
-"110149":http://code.google.com/p/chromium/issues/detail?id=110149
+h5. "28084":http://code.google.com/p/chromium/issues/detail?id=28084 Implement extensions APIs to execute browser commands
 
-Implement extensions APIs to execute browser commands. Would be nice if they exposed the ability do a native Restore Tab, to close the 'save password' or Download box, etc. (I.e. A more general form of the initKeyboardEvent issue.)
-"28084":http://code.google.com/p/chromium/issues/detail?id=28084
+Would be nice if they exposed the ability do a native Restore Tab, to close the 'save password' or Download box, etc. (I.e. A more general form of the initKeyboardEvent issue.)
 
 
 h3. Search engines:
 
-An API to access a user's search engines, so we can implement the "keyword"[tab] search UX that Chrome's omnibar offers. This would be useful for the Vomnibar.
-"70700":http://code.google.com/p/chromium/issues/detail?id=70700
+h5. "70700":http://code.google.com/p/chromium/issues/detail?id=70700 An API to access a user's search engines, so we can implement the "keyword"[tab] search UX that Chrome's omnibar offers. This would be useful for the Vomnibar.
