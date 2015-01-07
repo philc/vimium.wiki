@@ -44,7 +44,11 @@ h5. "32350":http://code.google.com/p/chromium/issues/detail?id=32350 Simulated l
 _Closed Sep 2010. Status: *Duplicate* of "54768":https://code.google.com/p/chromium/issues/detail?id=54768.
 Issue "54768":https://code.google.com/p/chromium/issues/detail?id=54768 Closed Sep 2010. Status: *Fixed*_
 
-h5. "14737":http://code.google.com/p/chromium/issues/detail?id=14737 When restoring tabs, we don't preserve Chrome's tab order or history. Here is a feature request for Chrome to give us an API to hook into their tab reopening system, which would solve both issues for us.
+h5. "14737":http://code.google.com/p/chromium/issues/detail?id=14737 When restoring tabs, we don't preserve Chrome's tab order or history.
+
+Here is a feature request for Chrome to give us an API to hook into their tab reopening system, which would solve both issues for us.
+
+h5. "28226":https://code.google.com/p/chromium/issues/detail?id=28226 Implement APIs to trigger native context menu within extensions
 
 h3. Content Script Injection
 
@@ -66,6 +70,8 @@ _Closed Aug 2013. Status: *Fixed*_
 
 This would make interactions between iframes easier.
 
+h5.  "63979":https://code.google.com/p/chromium/issues/detail?id=63979 Should be able to use insertCSS and executeScript for a specific frame
+
 h3. New tab page
 
 h5. "136111":https://code.google.com/p/chromium/issues/detail?id=136111 New tab page override cannot be toggled via extension options
@@ -82,7 +88,28 @@ h5. "28084":http://code.google.com/p/chromium/issues/detail?id=28084 Implement e
 
 Would be nice if they exposed the ability do a native Restore Tab, to close the 'save password' or Download box, etc. (I.e. A more general form of the initKeyboardEvent issue.)
 
+h5. "135146":https://code.google.com/p/chromium/issues/detail?id=135146 PDF Viewer: Missing documentation of API (for web developers)
 
-h3. Search engines:
+Resolving this bug would allow us to scroll/search PDFs (and possibly more).
 
-h5. "70700":http://code.google.com/p/chromium/issues/detail?id=70700 An API to access a user's search engines, so we can implement the "keyword"[tab] search UX that Chrome's omnibar offers. This would be useful for the Vomnibar.
+h5. "155307":https://code.google.com/p/chromium/issues/detail?id=155307 Provide eventListenerList to webpages or chrome extensions
+
+h3. Execution permissions
+
+h5. "357664":https://code.google.com/p/chromium/issues/detail?id=357664 Content scripts cannot create Web workers from chrome-extension://..
+
+Resolving this allows us to write asynchronous functions (eg. regexp search) much more simply. Any other non-dom-oriented code (eg. re-positioning link hints so they have minimal overlap) could also benefit from using web workers. Managing/labelling link hints across multiple frames in a tab would be much simpler/better using a SharedWorker too.
+
+h5. "55804":https://code.google.com/p/chromium/issues/detail?id=55084 Apply content scripts to about: and data: urls
+
+"#1239":https://github.com/philc/vimium/issues/1293 / "#934":https://github.com/philc/vimium/issues/934 where we don't act on pages where the connection has errored would be resolved by this.
+
+h5.  "124989":https://code.google.com/p/chromium/issues/detail?id=124989 Extension's content scripts should be allowed to ignore CSP and web_accessible_resources
+
+h3. Vomnibar:
+
+h5. "70700":http://code.google.com/p/chromium/issues/detail?id=70700 An API to access a user's search engines, so we can implement the "keyword"[tab] search UX that Chrome's omnibar offers.
+
+h5. "158277":https://code.google.com/p/chromium/issues/detail?id=158277 Feature: Expose per-tab history in the API
+
+This would also be useful for ensuring whether our H/L commands will work correctly.
