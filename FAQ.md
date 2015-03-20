@@ -4,7 +4,7 @@ Click on the Vimium icon in your Chrome's toolbar. From there you can permanentl
 
 You can also view and edit all of the sites which Vimium has been excluded for. See your Vimium's Options Page in `chrome://extensions`.
 
-### How can I use Vimium on `file://...` URLs
+### How can I use Vimium on `file://...` URLs?
 
 Visit `chrome://extensions`, and tick the box *Allow access to file URLs* next to Vimium.  (Some users have reported that you need to "untick" then "retick" this flag when Vimium upgrades.)
 
