@@ -1,3 +1,7 @@
+How To
+----
+To search, first press '/' then the search expression followed by 'Enter'. You can alternate between the matches by typing 'n' to go forward and 'Shift' + 'n' to go back.
+
 Tips
 ----
 * Find queries are global and persistent -- if you search for 'test' in one tab, pressing `n` on any other tab will search for 'test' as well.
