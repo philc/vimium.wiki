@@ -20,7 +20,7 @@ As a workaround, Vimium has a lightweight replacement for Chrome's Omnibox. It's
 
 ### Why doesn't Vimium's Vomnibar use the custom search engines that can be configured in Chrome?
 
-We could if we could, but unfortunately [extensions cannot access](https://code.google.com/p/chromium/issues/detail?id=70700) the custom search engines which have been configured in Chrome. [Here are instructions](https://github.com/philc/vimium/wiki/Search-Engines) for quickly setting up custom search engines in Vimium's Vomnibar.
+We would if we could, but unfortunately [extensions cannot access](https://code.google.com/p/chromium/issues/detail?id=70700) the custom search engines which have been configured in Chrome. [Here are instructions](https://github.com/philc/vimium/wiki/Search-Engines) for quickly setting up custom search engines in Vimium's Vomnibar.
 
 ###  Why, once I hit "gs" for viewing page source, Vimium does not work on newly opened source page view tab.
 
