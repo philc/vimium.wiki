@@ -1,11 +1,11 @@
 How To
 ----
-To search, first press `/` then the search expression followed by `<Enter>`. You can alternate between the matches by typing `n` to go forward and `<Shift-n` to go back.
+To search, first press `/` then the search expression followed by `<Enter>`. You can alternate between the matches by typing `n` to go forward and `<Shift-n>` to go back.
 
 Tips
 ----
-* Find queries are global and persistent -- if you search for `test` in one tab, pressing `n` on any other tab will search for 'test' as well.
-* If your search matches the contents of a textbox whose contents you wish to modify, press `<Esc>` to enter insert mode and begin editing.
+* Find queries are global and persistent -- if you search for 'test' in one tab, pressing `n` on any other tab will search for 'test' as well.
+* If your search matches the contents of a input whose contents you wish to modify, press `<Esc>` to enter insert mode and begin editing.
 * Find queries have a history.  Use `<Up>` and `<Down>` to re-use previous queries.
 
 Case-sensitivity and RegExps
