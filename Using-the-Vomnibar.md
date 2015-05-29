@@ -62,7 +62,13 @@ d: https://duckduckgo.com/?ia=about&q=%s DuckDuckGo
 
 (Descriptions -- the last field -- are optional.)
 
-Custom search engines are used much as they are in Chrome's omnibox.  A query such as `w lake victoria` sends the query "lake victoria" to Wikipedia.
+Custom search engines are used much as they are in Chrome's omnibox.  A query such as
+
+```
+w lake victoria
+```
+
+sends the query "lake victoria" to Wikipedia.
 
 #### Re-using Recent Queries in Omni Mode
 
