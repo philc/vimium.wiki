@@ -1,7 +1,5 @@
 This page describes features in version 1.52+, not version 1.51.
 
-## The Vomnibar
-
 The vomnibar is Vimium's version of Chrome's omnibox.  It has three modes:
 
 - **Omni mode**: In "omni" mode, the vomnibar is used for selecting history entries, bookmarks and domains, for queries with the default search engine and for queries with custom search engines.  Search engines can be configured on options page.  The default keyboard bindings are `o` and `O`.
@@ -64,3 +62,14 @@ d: https://duckduckgo.com/?ia=about&q=%s DuckDuckGo
 
 (Descriptions -- the last field -- are optional.)
 
+Custom search engines are used much as they are in Chrome's omnibox.  A query such as `w lake victoria` sends the query "lake victoria" to Wikipedia.
+
+#### Re-using Recent Queries in Omni Mode
+
+After the vomnibar is initially opened, a single `<Tab>` opens the suggestion list with a list of history items ordered by recency.  When queries are selected, the original query text is re-inserted into the vomnibar input, where it can be either resubmitted or edited.
+
+#### Search Completion for Custom Search Engines
+
+For some custom search engines, the vomnibar supports search completion.  Search completion is provided for all of the custom search-engine examples listed above (and a couple more).
+
+(Completion engines are easy to write, see [here](https://github.com/philc/vimium/blob/master/background_scripts/completion_engines.coffee), and submissions of new completion engines are most welcome.)
