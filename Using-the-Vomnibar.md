@@ -73,3 +73,39 @@ After the vomnibar is initially opened, a single `<Tab>` opens the suggestion li
 For some custom search engines, the vomnibar supports search completion.  Search completion is provided for all of the custom search-engine examples listed above (and a couple more).
 
 (Completion engines are easy to write, see [here](https://github.com/philc/vimium/blob/master/background_scripts/completion_engines.coffee), and submissions of new completion engines are most welcome.)
+
+#### Activating Custom Search Engines
+
+As explained above, custom search engines can be activated by typing their keyword into the vomnibar.  However, custom search engines can also be bound to keyboard shortcuts.  Here's an example (based on the custom search-engine configuration, above).
+
+In the "Custom key mappings" section of the options page, key mappings can be entered as follows...j
+
+```
+# Google custom searches
+map ss Vomnibar.activate keyword=g
+map sS Vomnibar.activateInNewTab keyword=g
+
+# Wikipedia custom searches
+map sw Vomnibar.activate keyword=w
+map sW Vomnibar.activateInNewTab keyword=w
+
+# Google "feeling lucky" custom searches
+map sl Vomnibar.activate keyword=l
+map sL Vomnibar.activateInNewTab keyword=l
+```
+
+With these bindings, `ss` opens the vomnibar for Google search, `sw` for Wikipedia search, and `sl` for a Google's *I'm feeling lucky* search.  All of these support completion.  The given keyword must be defined in the "Custom search engines" section of the options page.
+
+## General Observation
+
+When searching in the vomnibar, Vimium tries to find the best match amongst the suggestions available by matching the query text against history items, bookmarks, and so on.  A higher score is assigned to matches at the start of a word, and a higher score still is assigned to matches which are whole words.
+
+This can be particularly useful with regard to bookmarks.  For example, when creating bookmarks, one can effectively create hot words by adding terms to the bookmark's title...
+
+```
+https://www.facebook.com/ - Facebook (FB)
+https://twitter.com/ - Twitter (T)
+https://github.com/philc/vimium - philc/vimium (GHV)
+```
+
+In this case, queries such as `fb`, `t` or `ghv` will achieve high scores in bookmark mode, and will rise to the top of the list of suggestion.
