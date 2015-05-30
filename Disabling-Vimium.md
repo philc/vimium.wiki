@@ -22,7 +22,7 @@ Here's a more complete exclusion rule example for GMail:
 
 If the list of excluded keys is *empty*, then Vimium is wholly disabled; for example:
 
-![Full Exclusion](https://cloud.githubusercontent.com/assets/2641335/7896330/6b4ede68-06ad-11e5-9e8b-791e06b0ec32.png)
+![Full Exclusion](https://cloud.githubusercontent.com/assets/2641335/7896332/86093816-06ad-11e5-83b6-76f51218cc7a.png)
 
 In this case, Vimium is wholly disabled on GMail.
 
