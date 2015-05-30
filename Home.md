@@ -1,4 +1,4 @@
-### Basics
+### Getting Started
 
 * For basic usage, please refer to our [README](https://github.com/philc/vimium#keyboard-bindings).
 * For frequently asked questions, there's the [FAQ](https://github.com/philc/vimium/wiki/FAQ).
