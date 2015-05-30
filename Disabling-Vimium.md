@@ -8,7 +8,7 @@ Vimium implements exclusion rules.  These control how and when Vimium is enabled
 
 If the list of excluded keys is _not empty_, then Vimium is partially disabled; for example:
 
-![Partial Exclusion](http://gdurl.com/fnM2)
+![Partial Exclusion](https://cloud.githubusercontent.com/assets/2641335/7896326/3bac8804-06ad-11e5-82c6-04ed0ba5bbac.png)
 
 In this case, Vimium is enabled as normal, except for the three listed keys.  These are passed through to the underlying page.  Here, we're using GMail's native `j`/`k` bindings, and GMail's native help screen (`?`).  All other Vimium keys are handled by Vimium, as usual.
 
@@ -16,13 +16,13 @@ You can quickly change excluded keys using the Vimium page popup.
 
 Here's a more complete exclusion rule example for GMail:
 
-![GMail Exclusion](https://cloud.githubusercontent.com/assets/2641335/5424132/ba2234c4-82da-11e4-911c-a84a420d27ae.png)
+![GMail Exclusion](https://cloud.githubusercontent.com/assets/2641335/7896330/6b4ede68-06ad-11e5-9e8b-791e06b0ec32.png)
 
 ### Wholly Disable Vimium on a Site
 
 If the list of excluded keys is *empty*, then Vimium is wholly disabled; for example:
 
-![Full Exclusion](http://gdurl.com/yMQB)
+![Full Exclusion](https://cloud.githubusercontent.com/assets/2641335/7896330/6b4ede68-06ad-11e5-9e8b-791e06b0ec32.png)
 
 In this case, Vimium is wholly disabled on GMail.
 
