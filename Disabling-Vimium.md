@@ -33,3 +33,11 @@ In *insert mode*, all Vimium bindings are temporarily disabled, and all keystrok
 ### URL Patterns
 
 URL patterns are [Javascript regular expressions](http://www.w3schools.com/jsref/jsref_obj_regexp.asp).  In addition, `*` is replaced with `.*` -- so it matches any sequence of zero or more characters.
+
+### Tip
+
+It is common to add and/or remove excluded keys.  A quick way to do so to bind a keyboard shortcut (for example, `Ctrl-Shift-V`) to the Vimium popup on the Chrome extensions page (`chrome://extensions/`, at the bottom of the page).
+
+![Extensions Page](https://cloud.githubusercontent.com/assets/2641335/7896345/47a1cdbc-06ae-11e5-96e0-4f43950ef940.png)
+
+![Vimium Keyboard Shortcut](https://cloud.githubusercontent.com/assets/2641335/7896349/6f4760c0-06ae-11e5-9886-bd0aae13893a.png)
