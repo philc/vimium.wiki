@@ -1,6 +1,6 @@
 ### How can I disable Vimium on certain sites, like Gmail?
 
-Click on the Vimium icon in your Chrome's toolbar. From there you can permanently exclude the current site.
+Click on the Vimium icon in your Chrome's toolbar. From there you can permanently exclude the current site.  Or, if you prefer to use mix Vimium's shortcuts with the pages's own shortcuts, then you can add a more sophisticated set of [exclusion rules](https://github.com/philc/vimium/wiki/Disabling-Vimium).
 
 You can also view and edit all of the sites which Vimium has been excluded for. See your Vimium's Options Page in `chrome://extensions`.
 
@@ -22,6 +22,10 @@ As a workaround, Vimium has a lightweight replacement for Chrome's Omnibox. It's
 
 We would if we could, but unfortunately [extensions cannot access](https://code.google.com/p/chromium/issues/detail?id=70700) the custom search engines which have been configured in Chrome. [Here are instructions](https://github.com/philc/vimium/wiki/Search-Engines) for quickly setting up custom search engines in Vimium's Vomnibar.
 
-###  Why, once I hit "gs" for viewing page source, Vimium does not work on newly opened source page view tab.
+###  Why, once I hit "gs" for viewing page source, Vimium does not work on newly opened source page view tab?
 
-This is 'cause chrome doesn't allow extensions to access that window.
+This is because chrome doesn't allow extensions to access that window.
+
+### How can I get Vimium to work on Chrome's New-Tab Page?
+
+Unfortunately, you can't -- Chrome doesn't allow extensions to run on that page.  As a workaround, you could try using an extension which bounces the new-tab page to a [page of your choice](https://chrome.google.com/webstore/detail/new-tab-url/njigpponciklokfkoddampoienefegcl) on which Vimium does run.
