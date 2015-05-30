@@ -23,9 +23,7 @@ If you have many searches engine already defined in your regular Chrome settings
 
 ## Ideas for search engine shortcuts
 
-Here is a list of useful and default google and other search engines 
-in the format specified by Vimium. If you think there is something generally useful
-that's missing, feel free to add it.
+Here is a list of useful and default google and other search engines in the format specified by Vimium. If you think there is something generally useful that's missing, feel free to add it.
 
 ```
 google.com: http://www.google.com/search?q=%s&ie=utf-8&oe=utf-8&aq=t
