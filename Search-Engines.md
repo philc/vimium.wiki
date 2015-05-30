@@ -20,8 +20,7 @@ g: https://www.google.com?q=%s Google
 
 ```
 
-So with the above example, if you typed "my-keyword cherry pie" into Vimium's Vomnibar and hit enter, Vimium
-would navigate to `www.google.com?q=cherry pie`
+So with the example above, if you typed "g cherry pie" into the vomnibar and hit `<Enter>`, then Vimium would navigate to `https://www.google.com?q=cherry%20pie`
 
 ## A shell script to copy your Chrome search engine settings into Vimium's settings
 If you have many searches engine already defined in your regular Chrome settings and you want to just copy them all into Vimium's settings format, it can be cumbersome to do so given Chrome's UI. To help with this, [here is a shell script](https://gist.github.com/philc/e849b48e6c5f32592d62) written by [hagabaka](https://github.com/hagabaka) to do so.
