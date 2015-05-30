@@ -2,8 +2,8 @@
 
 When the Vomnibar is in tabs mode (bound to `T` by default), tabs are ordered by recency.  So:
 
-- `T` `Enter` takes you to your most recently visited tab.
-- `T` `Tab` `Enter` takes you to your second most recently visited tab.
+- `T<Enter>` takes you to your most recently visited tab.
+- `T<Tab><Enter>` takes you to your second most recently visited tab.
 
 And so on.
 
@@ -19,4 +19,4 @@ When the Vomnibar is in bookmark mode, you can search for bookmarks by folder.  
 
 ### Smooth Scrolling
 
-If you use smooth scrolling, then press-and-hold `j` or `k` smooth scrolls the page down or up.   If you find the speed too slow or too fast, then increase or decrease the _Scroll step size_ setting on the options page.
+If you use smooth scrolling, then press-and-hold `j` or `k` smooth scrolls the page down or up.   If you find the speed too slow or too fast, then you can adjust the speed via the _Scroll step size_ setting on the options page.
