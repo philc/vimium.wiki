@@ -7,12 +7,17 @@ access Chrome's search engines.
 To edit your list of search engines and their shortcuts, open Vimium's options page.
 
 ## Syntax
-The syntax works like this: `my-keyword` is the keyword that you use to call the search. `%s` will be
+The syntax works like this: `keyword` is the keyword that you use to call the search. `%s` will be
 replaced with your search terms.
 
+
 ```
-my-keyword: www.google.com?q=%s
-# comments are lines that start with #
+# This is a comment.
+keyword: www.google.com?q=%s
+
+# Custom search engines can have descriptions.
+g: www.google.com?q=%s Google
+
 ```
 
 So with the above example, if you typed "my-keyword cherry pie" into Vimium's Vomnibar and hit enter, Vimium
