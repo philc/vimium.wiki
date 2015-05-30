@@ -9,4 +9,4 @@
 * Using [find mode](https://github.com/philc/vimium/wiki/Find-Mode).
 * Alternative [key mappings](https://github.com/philc/vimium/wiki/Key-Mappings).
 * Adding and managing [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines).
-* Partially, wholly or temporarily [disabling Vimium](https://github.com/philc/vimium/wiki/Disabling-Vimium).
+* Partially, wholly or temporarily [disabling Vimium](https://github.com/philc/vimium/wiki/Disabling-Vimium).  You can mix Vimium's keyboard shortcuts with sites' own shortcuts (for example, on GMail).
