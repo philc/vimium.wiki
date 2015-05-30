@@ -13,10 +13,10 @@ replaced with your search terms.
 
 ```
 # This is a comment.
-keyword: www.google.com?q=%s
+keyword: https://www.google.com?q=%s
 
 # Custom search engines can have descriptions.
-g: www.google.com?q=%s Google
+g: https://www.google.com?q=%s Google
 
 ```
 
