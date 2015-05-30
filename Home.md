@@ -1,7 +1,7 @@
 ### Basics
 
 * For basic usage, please refer to our [README](https://github.com/philc/vimium#keyboard-bindings)
-* [Frequently Asked Questions (FAQ)](https://github.com/philc/vimium/wiki/FAQ).
+* For frequently asked questions, there's the [FAQ](https://github.com/philc/vimium/wiki/FAQ).
 * Miscellaneous [tips and tricks](https://github.com/philc/vimium/wiki/Tips-and-Tricks).
 
 ### Tips for Power Users
