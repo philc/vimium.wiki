@@ -12,7 +12,7 @@ As in vim, many Vimium commands accept a prefix *count* argument.  For example, 
 
 ### Searching Bookmarks by Folder
 
-When the Vomnibar is in bookmark mode, you can search for bookmarks by folder.  By including `/` in the query, the query will also be matched against your bookmark folders.  For example, to find bookmarks related to the BBC in the "Mobile bookmarks" folder, try:
+When the Vomnibar is in bookmark mode, you can search for bookmarks by folder.  By including `/` in the query, the query will also be matched against the names of bookmark folders.  For example, to find bookmarks related to the BBC in the "Mobile bookmarks" folder, try:
 
     /mob bbc
 
