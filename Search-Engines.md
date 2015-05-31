@@ -30,7 +30,7 @@ To help, here is a small [shell script](https://gist.github.com/philc/e849b48e6c
 
 (If you use Chrome instead of Chromium, then you may have to edit this script, replacing `chromium` in the obvious path with `google-chrome`.  See this [comment](https://gist.github.com/philc/e849b48e6c5f32592d62#comment-1464029).)
 
-## Ideas for search engine shortcuts
+## Ideas for search-engine shortcuts
 
 Here is a list of useful and default google and other search engines in the format specified by Vimium. If you think there is something generally useful that's missing, feel free to add it.
 
