@@ -18,7 +18,7 @@ When the Vomnibar is in bookmark mode, you can search for bookmarks by folder.  
 
 ### Smooth Scrolling
 
-If you use smooth scrolling, then press-and-hold `j` or `k` smooth scrolls the page down or up.   If you find the speed either too slow or too fast, then you can adjust it via the _Scroll step size_ setting on the options page.
+If smooth scrolling is enabled, then press-and-hold `j` or `k` smooth scrolls the page down or up.   If you find the speed either too slow or too fast, then you can adjust it via the _Scroll step size_ setting on the options page.
 
 Smooth scrolling is enabled by default, but can be disabled on the options page (under advanced options).
 
