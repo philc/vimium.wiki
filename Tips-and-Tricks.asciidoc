@@ -40,11 +40,10 @@ Similarly, for custom search engines, immediately after launching the custom sea
 
 _(Applies only to versions 1.52 onwards.)_
 
-Search completion is activated for custom search engines only, not for default search.  Nevertheless, you can get search completion for your default search engine by adding it also as a custom search engine:
+Search completion is activated for custom search engines only, not for default search.  Nevertheless, you can get search completion for your default search engine by adding it also as a custom search engine.  For example:
 
 ```
-g: https://www.google.ie/search?q=%s Google
-w: http://en.wikipedia.org/w/index.php?title=Special:Search&search=%s Wikipedia
+g: https://www.google.com/search?q=%s Google
 ```
 
 ### Keyboard shortcuts for custom search engines
@@ -56,7 +55,7 @@ Custom search engines can be launched directly with keyboard shortcuts (that is,
 _Custom search engines_:
 
 ```
-g: https://www.google.ie/search?q=%s Google
+g: https://www.google.com/search?q=%s Google
 w: http://en.wikipedia.org/w/index.php?title=Special:Search&search=%s Wikipedia
 ```
 
