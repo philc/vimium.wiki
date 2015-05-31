@@ -42,6 +42,15 @@ _(Applies only to versions 1.52 onwards.)_
 
 Custom search engines can be launched directly with keyboard shortcuts (that is, without the need to open the vomnibar and enter the search engine's keyword followed by `<Space>`).  Here are a couple of examples.
 
+_Custom search engines_:
+
+```
+g: https://www.google.ie/search?q=%s Google
+w: http://en.wikipedia.org/w/index.php?title=Special:Search&search=%s Wikipedia
+```
+
+_Custom key mappings_:
+
 ```
 map s Vomnibar.activate keyword=g
 map w Vomnibar.activate keyword=w
