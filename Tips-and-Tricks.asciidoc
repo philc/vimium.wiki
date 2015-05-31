@@ -69,7 +69,7 @@ map w Vomnibar.activate keyword=w
 
 (Note the additional `keyword=X` option.  This selects the custom search engine to activate.)
 
-Configured this way, `s` and `w` launch the vomnibar directly in custom-search mode for Google and Wikipedia, respectively.
+Configured this way, keyboard shortcuts `s` and `w` launch the vomnibar directly in custom-search mode for Google and Wikipedia, respectively.
 
 Such keyword options can only be used for `Vomnibar.activate` and `Vomnibar.activateInNewTab`.
 
