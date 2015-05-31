@@ -23,7 +23,7 @@ g: https://www.google.ie/search?q=%s Google search
 
 With the example above, if you typed `g cherry pie<Enter>` into the Vomnibar, then Vimium would navigate to `https://www.google.ie/search?q=cherry+pie`.
 
-## Copying your Chromium/Chrome search-engine settings
+## Chromium/Chrome's search-engine settings
 
 It can be cumbersome if you have many search engines in your regular Chrome settings and want to copy them into Vimium.
 To help, here is a small [shell script](https://gist.github.com/philc/e849b48e6c5f32592d62) (written by [hagabaka](https://github.com/hagabaka)) to extract your search-engine settings from Chrome.
