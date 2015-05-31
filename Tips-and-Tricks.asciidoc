@@ -36,6 +36,17 @@ In omni mode (`o` or `O`), when the Vomnibar is initially opened, `<Tab>` opens 
 
 Similarly, for custom search engines, immediately after launching the custom search engine, `<Tab>` opens a list of recent queries with that search engine.
 
+### Completion for default search
+
+_(Applies only to versions 1.52 onwards.)_
+
+Search completion is activated for custom search engines only, not for default search.  Nevertheless, you can get search completion for your default search engine by adding it also as a custom search engine:
+
+```
+g: https://www.google.ie/search?q=%s Google
+w: http://en.wikipedia.org/w/index.php?title=Special:Search&search=%s Wikipedia
+```
+
 ### Keyboard shortcuts for custom search engines
 
 _(Applies only to versions 1.52 onwards.)_
