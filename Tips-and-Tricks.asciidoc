@@ -40,7 +40,7 @@ Similarly, for custom search engines, immediately after launching the custom sea
 
 _(Applies only to versions 1.52 and above.)_
 
-Search completion is activated for custom search engines only, not for default search.  Nevertheless, you can get search completion for your default search engine by adding it also as a custom search engine.  For example:
+Search completion is activated for custom search engines only, not for the default search engine.  Nevertheless, you can get search completion for your default search engine by adding it also as a custom search engine.  For example:
 
 ```
 g: https://www.google.com/search?q=%s Google
