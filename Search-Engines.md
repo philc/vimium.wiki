@@ -1,29 +1,34 @@
 ## Overview
-This feature allows you to add keyword shortcuts for searching with your search engines in Vimium's Vomnibar
-(type "o" to open the Vomnibar). This works very similarly to Chrome's built-in Search Engine
-shortcuts. Vimium has its own list of search engine shortcuts because Chrome extensions like Vimium can't
-access Chrome's search engines.
 
-To edit your list of search engines and their shortcuts, open Vimium's options page.
+This feature allows you to add keyword shortcuts for searching with your custom search engines in Vimium's Vomnibar
+(type "o" to open the Vomnibar). This works very similarly to Chrome's built-in search-engine
+shortcuts. Vimium has its own list of search engine shortcuts because Chrome extensions like Vimium do not have
+access to Chrome's search engines.
+
+Your search engines and their shortcuts can be edited on Vimium's options page.
 
 ## Syntax
-The syntax works like this: `keyword` is the keyword that you use to call the search. `%s` will be
-replaced with your search terms.
+
+Each search engine consists of a keyword and a search URL.  `%s` in the search URL will be replaced with your search terms.
 
 
 ```
 # This is a comment.
-keyword: https://www.google.com?q=%s
+keyword: https://www.google.ie/search?q=%s
 
 # Custom search engines can have descriptions.
-g: https://www.google.com?q=%s Google
+g: https://www.google.ie/search?q=%s Google search
 
 ```
 
-So with the example above, if you typed "g cherry pie" into the vomnibar and hit `<Enter>`, then Vimium would navigate to `https://www.google.com?q=cherry+pie`
+With the example above, if you typed `g cherry pie<Enter>` into the Vomnibar, then Vimium would navigate to `https://www.google.ie/search?q=cherry+pie`.
 
-## A shell script to copy your Chrome search engine settings into Vimium's settings
-If you have many searches engine already defined in your regular Chrome settings and you want to just copy them all into Vimium's settings format, it can be cumbersome to do so given Chrome's UI. To help with this, [here is a shell script](https://gist.github.com/philc/e849b48e6c5f32592d62) written by [hagabaka](https://github.com/hagabaka) to do so.
+## Copying your Chromium/Chrome search-engine settings
+
+It can be cumbersome if you have many search engines in your regular Chrome settings and want to copy them into Vimium.
+To help, here is a small [shell script](https://gist.github.com/philc/e849b48e6c5f32592d62) (written by [hagabaka](https://github.com/hagabaka)) to extract your search-engine settings from Chrome.
+
+(If you use Chrome instead of Chromium, then you may have to edit this script, replacing `chromium` in the obvious path with `google-chrome`.  See [here](https://gist.github.com/philc/e849b48e6c5f32592d62#comment-1464029).)
 
 ## Ideas for search engine shortcuts
 
@@ -32,7 +37,7 @@ Here is a list of useful and default google and other search engines in the form
 ```
 google.com: http://www.google.com/search?q=%s&ie=utf-8&oe=utf-8&aq=t
 
-search.creativecommons.org: http://search.creativecommons.org/?q=%
+search.creativecommons.org: http://search.creativecommons.org/?q=%s
 
 search.yahoo.com: http://search.yahoo.com/search?p=%s&ei=UTF-8
 
