@@ -20,3 +20,9 @@ When the Vomnibar is in bookmark mode, you can search for bookmarks by folder.  
 ### Smooth Scrolling
 
 If you use smooth scrolling, then press-and-hold `j` or `k` smooth scrolls the page down or up.   If you find the speed either too slow or too fast, then you can adjust it via the _Scroll step size_ setting on the options page.
+
+### Frames
+
+Some web pages use frames.  The `gf` command can be used to move the focus between frames.  When selecting frames in this way, the border of the active frame flashes yellow.
+
+Nevertheless, on pages with many frames, it can be difficult to keep track of which frame contains the focus.  The `gF` command returns the focus to the main frame.
