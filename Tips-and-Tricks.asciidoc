@@ -27,3 +27,25 @@ Smooth scrolling is enabled by default, but can be disabled on the options page 
 Some web pages use frames.  The `gf` command can be used to move the focus between frames.  When selecting frames in this way, the border of the active frame flashes yellow.
 
 Nevertheless, on pages with many frames, it can be difficult to keep track of which frame contains the focus.  The `gF` command returns the focus to the main frame.
+
+### Repeat recent queries
+
+*(Applies only to versions 1.52 onwards.)*
+
+In omni mode (`o` or `O`), when the Vomnibar is initially opened, `Tab` opens a list of recent queries and searches.  When selected, searches can be re-run or edited.
+
+Similarly, for custom search engines, immediately after launching the custom search engine, `Tab` opens a list of recent queries with that search engine.
+
+### Keyboard shortcuts for custom search engines
+
+*(Applies only to versions 1.52 onwards.)*
+
+Custom search engines can be launched directly with keyboard shortcuts (that is, without the need to open the vomnibar and enter the search engine's keyword followed by `<Space>`).  Here are a couple of examples.
+
+```
+map s Vomnibar.activate keyword=g
+map w Vomnibar.activate keyword=w
+
+```
+
+(These examples assume existing custom search engines `g` for Google and `w` for Wikipedia.)
