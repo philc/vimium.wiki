@@ -28,7 +28,7 @@ With the example above, if you typed `g cherry pie<Enter>` into the Vomnibar, th
 It can be cumbersome if you have many search engines in your regular Chrome settings and want to copy them into Vimium.
 To help, here is a small [shell script](https://gist.github.com/philc/e849b48e6c5f32592d62) (written by [hagabaka](https://github.com/hagabaka)) to extract your search-engine settings from Chrome.
 
-(If you use Chrome instead of Chromium, then you may have to edit this script, replacing `chromium` in the obvious path with `google-chrome`.  See [here](https://gist.github.com/philc/e849b48e6c5f32592d62#comment-1464029).)
+(If you use Chrome instead of Chromium, then you may have to edit this script, replacing `chromium` in the obvious path with `google-chrome`.  See this [comment](https://gist.github.com/philc/e849b48e6c5f32592d62#comment-1464029).)
 
 ## Ideas for search engine shortcuts
 
