@@ -56,7 +56,7 @@ recent: https://www.google.com/search?hl=en&tbo=1&tbs=qdr:y&q=%s
 hn: https://www.hnsearch.com/search#request/submissions&q=%s&start=0
 
 # Find your way from your home to places using Google Maps
-home: http://maps.google.com/maps?f=q&source=s_q&hl=en&q=from+INPUT+YOUR+ADDRESS+to+%s
+home: https://www.google.com/maps/dir/INPUT+YOUR+ADDRESS/%s
 
 # Stack Overflow
 so: http://stackoverflow.com/search?q=%s
