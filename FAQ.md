@@ -1,12 +1,14 @@
 ### How can I disable Vimium on certain sites, like Gmail?
 
-Click on the Vimium icon in your Chrome's toolbar. From there you can permanently exclude the current site.  Or, if you prefer to use mix Vimium's shortcuts with the pages's own shortcuts, then you can add a more sophisticated set of [exclusion rules](https://github.com/philc/vimium/wiki/Disabling-Vimium).
+Click on the Vimium icon in your Chrome's toolbar. From there you can permanently exclude the current site.  Or, if you prefer to mix Vimium's shortcuts with the page's own shortcuts, then you can add a more sophisticated set of [exclusion rules](https://github.com/philc/vimium/wiki/Disabling-Vimium).
 
-You can also view and edit all of the sites which Vimium has been excluded for. See your Vimium's Options Page in `chrome://extensions`.
+You can also view and edit all of the sites for which Vimium has been disabled on the options page.
 
 ### How can I use Vimium on `file://...` URLs?
 
-Visit `chrome://extensions`, and tick the box *Allow access to file URLs* next to Vimium.  (Some users have reported that you need to "untick" then "retick" this flag when Vimium upgrades.)
+Visit `chrome://extensions`, and tick the box *Allow access to file URLs* next to Vimium.
+
+(Some users have reported that you need to untick then retick this flag when Vimium upgrades.)
 
 ### Can Vimium focus Chrome's Omnibox for me?
 

@@ -28,7 +28,7 @@ Some web pages use frames.  The `gf` command can be used to move the focus betwe
 
 Nevertheless, on pages with many frames, it can be difficult to keep track of which frame contains the focus.  The `gF` command returns the focus to the main frame.
 
-### Repeat recent queries
+### Repeat recent Vomnibar queries
 
 _(Applies only to versions 1.52 and above.)_
 
@@ -50,7 +50,7 @@ g: https://www.google.com/search?q=%s Google
 
 _(Applies only to versions 1.52 and above.)_
 
-Custom search engines can be launched directly with keyboard shortcuts (that is, without the need to open the vomnibar and enter the search engine's keyword followed by `<Space>`).  Here are a couple of examples.
+Custom search engines can be launched directly with keyboard shortcuts (that is, without the need to open the Vomnibar and enter the search engine's keyword followed by `<Space>`).  Here are a couple of examples.
 
 _Custom search engines_:
 
@@ -69,7 +69,7 @@ map w Vomnibar.activate keyword=w
 
 (Note the additional `keyword=X` option.  This selects the custom search engine to activate.)
 
-Configured this way, keyboard shortcuts `s` and `w` launch the vomnibar directly in custom-search mode for Google and Wikipedia, respectively.
+Configured this way, keyboard shortcuts `s` and `w` launch the Vomnibar directly in custom-search mode for Google and Wikipedia, respectively.
 
 Such keyword options can only be used for `Vomnibar.activate` and `Vomnibar.activateInNewTab`.
 
