@@ -30,4 +30,4 @@ This is because chrome doesn't allow extensions to access that window.
 
 ### How can I get Vimium to work on Chrome's New-Tab Page?
 
-Unfortunately, you can't -- Chrome doesn't allow extensions to run on that page.  As a workaround, you could try using an extension which bounces the new-tab page to a [page of your choice](https://chrome.google.com/webstore/detail/new-tab-url/njigpponciklokfkoddampoienefegcl) on which Vimium does run.
+The New-Tab Page now supports Chrome extensions. Chrome focuses the omnibox when the New-Tab Page is opened, so to use a Vimium command you should focus the page by clicking, double-tapping `<F6>` or pressing `<Tab>`.  If this isn't to your liking, you could try using an extension which bounces the new-tab page to a [page of your choice](https://chrome.google.com/webstore/detail/new-tab-url/njigpponciklokfkoddampoienefegcl) which supports Vimium better.
