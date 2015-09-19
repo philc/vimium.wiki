@@ -10,9 +10,4 @@
 * Alternative [key mappings](https://github.com/philc/vimium/wiki/Key-Mappings).
 * Adding and managing [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines).
 * Partially, wholly or temporarily [disabling Vimium](https://github.com/philc/vimium/wiki/Disabling-Vimium).  You can mix Vimium's keyboard shortcuts with sites' own shortcuts (for example, on GMail).
-
-### Upcoming features
-
-*These features are in Vimium versions 1.52 onwards, not version 1.51 (the current Chrome-Store release at the time of writing, 2015-01-31).*
-
 * Custom search-engine [search completion](https://github.com/philc/vimium/wiki/Search-Completion).
