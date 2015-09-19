@@ -1,6 +1,8 @@
 
 Vimium supports search completion for custom search engines (not for the default search engine).  Search completion is activated whenever the search URL of a custom search engine matches one of the completion engines built into Vimium.
 
+To activate search completion, type the search completion keyword as defined in settings (such as 'g') and press space.
+
 Here are a couple of examples of how the vomnibar looks with search completion.
 
 ![Search completion example 1](https://cloud.githubusercontent.com/assets/2641335/7901656/fed1aad4-078a-11e5-8458-63079a20ba0d.png)
