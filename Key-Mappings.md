@@ -35,8 +35,9 @@ but this very well might not parse correctly. I didn't test them since they work
 # <a id='russian'></a>Russian Language Keyboards
 
 Contributed by [@pletinsky](https://github.com/pletinsky).
+Updated by [@tmp6154](https://github.com/tmp6154).
 
-    map  ? showHelp
+    map  , showHelp
     map  о scrollDown
     map  л scrollUp
     map  р scrollLeft
@@ -47,64 +48,72 @@ Contributed by [@pletinsky](https://github.com/pletinsky).
     map  яД scrollToRight
     map  <с-у> scrollDown
     map  <с-н> scrollUp
-    
+
     map  в scrollPageDown
     map  г scrollPageUp
     map  к reload
     map  пы toggleViewSource
-    
+
     map  ш enterInsertMode
-    
+
     map  Р goBack
     map  Д goForward
     map  пг goUp
     map  пГ goToRoot
-    
+
     map  пш focusInput
-    
-    map  а     LinkHints.activateMode
-    map  А     LinkHints.activateModeToOpenInNewTab
+
+    map  а LinkHints.activateMode
+    map  А LinkHints.activateModeToOpenInNewTab
     map  <ф-а> LinkHints.activateModeWithQueue
-    
+
     map  . enterFindMode
     map  т performFind
     map  Т performBackwardsFind
-    
+
     map  хх goPrevious
     map  ъъ goNext
-    
+
     map  нн copyCurrentUrl
     map  на LinkHints.activateModeToCopyLinkUrl
-    
+
     map  з openCopiedUrlInCurrentTab
     map  З openCopiedUrlInNewTab
-    
+
     map  Л nextTab
     map  О previousTab
     map  пе nextTab
     map  пЕ previousTab
     map  п0 firstTab
     map  п; lastTab
-    
-    
+
+
     map  ц moveTabToNewWindow
     map  е createTab
     map  не duplicateTab
     map  ч removeTab
     map  Ч restoreTab
-    
+
     map  щ Vomnibar.activate
     map  Щ Vomnibar.activateInNewTab
-    
+
     map  Е Vomnibar.activateTabSelection
-    
+
     map  и Vomnibar.activateBookmarks
     map  И Vomnibar.activateBookmarksInNewTab
-    
+
     map  па nextFrame
-    
+
     map  ь Marks.activateCreateMode
-    map  ё  Marks.activateGotoMode
+    map  ё Marks.activateGotoMode
+
+    map  <ф-з> togglePinTab
+
+    map  ББ moveTabLeft
+    map  ЮЮ moveTabRight
+
+    map  м enterVisualMode
+    map  М enterVisualLineMode
 
 
 # <a id='bulgarian'></a>Bulgarian Language Keyboards
