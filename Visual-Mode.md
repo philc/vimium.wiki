@@ -1,12 +1,9 @@
-Visual Mode
-----
-
 Visual mode is used for selecting text on the page.
 
-- `v` enter visual mode
-- `V` enter visual line mode
+- use `v` to enter visual mode
+- use `V` to enter visual line mode
 
-Visual mode implements a number of vim-like movements, `j`, `k`, `w`, `e`, `b`, etc.
+Visual mode implements a number of vim-like movements, `j`, `k`, `h`, `l`, `w`, `e`, `b`, etc.
 
 Exiting visual mode:
 

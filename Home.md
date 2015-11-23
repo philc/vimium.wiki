@@ -11,3 +11,4 @@
 * Adding and managing [custom search engines](https://github.com/philc/vimium/wiki/Search-Engines).
 * Partially, wholly or temporarily [disabling Vimium](https://github.com/philc/vimium/wiki/Disabling-Vimium).  You can mix Vimium's keyboard shortcuts with sites' own shortcuts (for example, on GMail).
 * Custom search-engine [search completion](https://github.com/philc/vimium/wiki/Search-Completion).
+* Tips for using [visual mode](https://github.com/philc/vimium/wiki/Visual-Mode).
