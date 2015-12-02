@@ -3,6 +3,7 @@ To use any one of these mappings, copy their list of `map` commands and and past
 * [Emacs](#emacs)
 * [Russian](#russian-language-keyboards)
 * [Bulgarian](#bulgarian-language-keyboards)
+* [Hebrew](#hebrew-language-keyboards)
 
 # <a id='emacs'></a>Emacs
 
@@ -184,3 +185,66 @@ Contributed by [@chpet](https://github.com/chpet).
     map  жо nextFrame
     map  п  Marks.activateCreateMode
     map  `  Marks.activateGotoMode
+
+# <a id='hebrew'></a>Hebrew Language Keyboards
+Contributed by [@david206](https://github.com/david206).
+
+    map  ח scrollDown
+    map  ל scrollUp
+    map  י scrollLeft
+    map  ך scrollRight
+    map  עע scrollToTop
+    map  זH scrollToLeft
+    map  זL scrollToRight
+    map  <с-ק> scrollDown
+    map  <с-ט> scrollUp
+    
+    map  ג scrollPageDown
+    map  ו scrollPageUp
+    map  ר reload
+    map  עד toggleViewSource
+    
+    map  ן enterInsertMode
+    
+    map  עו goUp
+    map  עU goToRoot
+    
+    map  ען focusInput
+    
+    map  כ LinkHints.activateMode
+    map  <א-כ> LinkHints.activateModeWithQueue
+    
+    map  . enterFindMode
+    map  מ performFind
+    
+    # goPrevious and goNext are bit tricky because the Hebrew mapping overriding the English one
+    #map  ]] goPrevious
+    #map  [[ goNext
+    
+    map  טט copyCurrentUrl
+    map  טכ LinkHints.activateModeToCopyLinkUrl
+    
+    map  פ openCopiedUrlInCurrentTab
+    
+    map  עא nextTab
+    map  עT previousTab
+    map  ע0 firstTab
+    map  ע$ lastTab
+    
+    map  א createTab
+    map  טא duplicateTab
+    map  ס removeTab
+    
+    map  ם Vomnibar.activate
+    
+    map  נ Vomnibar.activateBookmarks
+    
+    map  עכ nextFrame
+    
+    map  צ Marks.activateCreateMode
+    map  ; Marks.activateGotoMode
+    map ;; Marks.setPreviousPosition
+    
+    map  <א-פ> togglePinTab
+    
+    map  ה enterVisualMode
