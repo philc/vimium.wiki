@@ -217,7 +217,7 @@ Contributed by [@david206](https://github.com/david206).
     map  . enterFindMode
     map  מ performFind
     
-    # goPrevious and goNext are bit tricky because the Hebrew mapping overriding the English one
+    # goPrevious and goNext are tricky because the Hebrew mapping overriding the English one
     #map  ]] goPrevious
     #map  [[ goNext
     
@@ -236,14 +236,13 @@ Contributed by [@david206](https://github.com/david206).
     map  ס removeTab
     
     map  ם Vomnibar.activate
-    
+    map  עק Vomnibar.activateEditUrl
     map  נ Vomnibar.activateBookmarks
     
     map  עכ nextFrame
     
     map  צ Marks.activateCreateMode
     map  ; Marks.activateGotoMode
-    map ;; Marks.setPreviousPosition
     
     map  <א-פ> togglePinTab
     
