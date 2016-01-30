@@ -13,6 +13,3 @@
 * Custom search-engine [search completion](https://github.com/philc/vimium/wiki/Search-Completion).
 * Tips for using [visual mode](https://github.com/philc/vimium/wiki/Visual-Mode).
 
-### Experimental/Beta
-
-* Using [edit mode](https://github.com/philc/vimium/wiki/Edit-Mode).
