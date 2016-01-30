@@ -10,6 +10,10 @@ Visit `chrome://extensions`, and tick the box *Allow access to file URLs* next t
 
 (Some users have reported that you need to untick then retick this flag when Vimium upgrades.)
 
+### Why doesn't Vimium work on the Chrome Store or URLs starting with chrome://?
+
+Chrome disables all extensions on these pages for security reasons.
+
 ### Can Vimium focus Chrome's Omnibox for me?
 
 Unfortunately this [isn't supported](http://stackoverflow.com/questions/5103218/goolge-chrome-extensions-set-focus-to-omnibar) by Chrome's extension API. However, Vimium has its own implementation of the Omnibox (called the Vomnibar) which is chock-full of hotkey goodness. Hit `o` to access it.
