@@ -32,6 +32,6 @@ This is because chrome doesn't allow extensions to access that window.
 
 The New-Tab Page now supports Chrome extensions. Chrome focuses the omnibox when the New-Tab Page is opened, so to use a Vimium command you should focus the page by clicking, double-tapping `<F6>` or pressing `<Tab>`.  If this isn't to your liking, you could try using an extension which bounces the new-tab page to a [page of your choice](https://chrome.google.com/webstore/detail/new-tab-url/njigpponciklokfkoddampoienefegcl) which supports Vimium better.
 
-### Why can't I remap Ctrl-N on Linux and Windows?
+### Why can't I remap Ctrl-N and similar keys on Linux and Windows?
 
 Chrome won't let extensions like Vimium interfere with certain application-level key bindings.
