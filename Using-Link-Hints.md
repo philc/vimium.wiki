@@ -33,7 +33,7 @@ Some tips for filtered hints:
   characters at the start of the link's text, then Vimium very quickly selects the
   link you're after.
 
-- (Version 1.55+)  There is an setting on the options page which requires you
+- (Version 1.55+)  There is a setting on the options page which requires you
   to hit `<Enter>` to activate a link by typing its link text.  This avoids the
   (common) problem of unintentionally executing Vimium commands after the link
   has been activated.
