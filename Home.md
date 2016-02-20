@@ -13,4 +13,5 @@
 * Custom search-engine [search completion](https://github.com/philc/vimium/wiki/Search-Completion).
 * Tips for using [visual mode](https://github.com/philc/vimium/wiki/Visual-Mode).
 * Tips for using [link hints](https://github.com/philc/vimium/wiki/Using-Link-Hints).
+* Using [command options](https://github.com/philc/vimium/wiki/Command-Options).
 
