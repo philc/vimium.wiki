@@ -1,7 +1,8 @@
 #Command Options
 This applies to version 1.55+
 
-Any commands which accept a prefix count, can also be mapped to a key binding with an explicit prefix count.  Here are some examples:
+##Count Prefixes
+Any commands which accept a count prefix, can also be mapped to a key binding with an explicit count prefix.  Here are some examples:
 
 ```
 # This approximates a closeWindow command.
