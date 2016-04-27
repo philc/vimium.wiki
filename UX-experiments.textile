@@ -1,7 +1,0 @@
-h3. Using right-aligned links instead of left-aligned links
-
-Here's as preview of what it looks like. While it looks pretty good on "easy" pages like google search results, it starts to get confusing when many links are very close together; see the popout menu on amazon.com
-
-<img src="http://files.philisoft.com/vimium/right_aligned_links_on_google.png"/>
-
-<img src="http://files.philisoft.com/vimium/right_aligned_links_on_amazon.png"/>
