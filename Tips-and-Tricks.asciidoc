@@ -67,3 +67,12 @@ Configured this way, keyboard shortcuts `s` and `w` launch the Vomnibar directly
 
 Such keyword options can only be used for `Vomnibar.activate` and `Vomnibar.activateInNewTab`.
 
+### Custom key mappings with a count
+
+Custom key mappings can include a count; for example:
+
+```
+map d scrollDown count=5
+```
+
+With such a mapping (and with smooth scrolling), `d`-and-hold gives a faster scroll than `j`-and-hold.
