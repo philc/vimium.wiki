@@ -76,3 +76,18 @@ map d scrollDown count=5
 ```
 
 With such a mapping (and with smooth scrolling), `d`-and-hold gives a faster scroll than `j`-and-hold.
+
+### Using the Escape key in inputs
+
+Vimium uses the `<Escape>` key to exit insert mode.  Some web sites use
+the `<Escape>` key to perform actions (like closing a window) from within
+inputs.  For such web sites, Vimium effectively blocks the site's own
+functionality.  One example of this is the Messenger popups used by Facebook.
+
+The `passNextKey` command solves the problem.
+
+```
+map <c-]> passNextKey
+```
+
+Now, `<c-]><Escape>` passes the `<Escape>` key to the web page itself.  In the case of Facebook, this closes the Messenger popup.
