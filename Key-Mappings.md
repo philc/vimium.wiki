@@ -66,7 +66,7 @@ Updated by [@tmp6154](https://github.com/tmp6154).
 
     map  а LinkHints.activateMode
     map  А LinkHints.activateModeToOpenInNewTab
-    map  <ф-а> LinkHints.activateModeWithQueue
+    map  <a-а> LinkHints.activateModeWithQueue
 
     map  . enterFindMode
     map  т performFind
@@ -108,7 +108,7 @@ Updated by [@tmp6154](https://github.com/tmp6154).
     map  ь Marks.activateCreateMode
     map  ё Marks.activateGotoMode
 
-    map  <ф-з> togglePinTab
+    map  <a-з> togglePinTab
 
     map  ББ moveTabLeft
     map  ЮЮ moveTabRight
