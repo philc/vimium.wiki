@@ -77,6 +77,13 @@ map d scrollDown count=5
 
 With such a mapping (and with smooth scrolling), `d`-and-hold gives a faster scroll than `j`-and-hold.
 
+The following open multiple links in new tabs, switching to each as it is created:
+
+```
+map qf LinkHints.activateModeToOpenInNewForegroundTab count=999999
+
+```
+
 ### Using the Escape key in inputs
 
 Vimium uses the `<Escape>` key to exit insert mode.  Some web sites use
