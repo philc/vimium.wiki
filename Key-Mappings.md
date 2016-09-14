@@ -249,7 +249,7 @@ Contributed by [@david206](https://github.com/david206).
     
     map  ה enterVisualMode
 
-# <a id='mongolian'></a>Mongolian (Cyrillic) Language Keyboards
+# <a id='mongolian-language-keyboards'></a>Mongolian (Cyrillic) Language Keyboards
 
 Contributed by [@altantur](https://github.com/altantur).
 
