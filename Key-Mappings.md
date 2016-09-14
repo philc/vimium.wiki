@@ -4,6 +4,7 @@ To use any one of these mappings, copy their list of `map` commands and and past
 * [Russian](#russian-language-keyboards)
 * [Bulgarian](#bulgarian-language-keyboards)
 * [Hebrew](#hebrew-language-keyboards)
+* [Mongolian](#mongolian-language-keyboards)
 
 # <a id='emacs'></a>Emacs
 
@@ -247,3 +248,85 @@ Contributed by [@david206](https://github.com/david206).
     map  <א-פ> togglePinTab
     
     map  ה enterVisualMode
+
+# <a id='mongolian'></a>Mongolian (Cyrillic) Language Keyboards
+
+Contributed by [@altantur](https://github.com/altantur).
+
+    map  , showHelp
+    map  р scrollDown
+    map  о scrollUp
+    map  л scrollLeft
+    map  х scrollRight
+    map  аа scrollToTop
+    map  А scrollToBottom
+    map  яХ scrollToLeft
+    map  яЛ scrollToRight
+    map  <с-н> scrollDown
+    map  <с-х> scrollUp
+
+    map  б scrollPageDown
+    map  г scrollPageUp
+    map  ж reload
+    map  пы toggleViewSource
+
+    map  ш enterInsertMode
+
+    map  Х goBack
+    map  Л goForward
+    map  аг goUp
+    map  аГ goToRoot
+
+    map  аш focusInput
+
+    map  ө LinkHints.activateMode
+    map  Ө LinkHints.activateModeToOpenInNewTab
+    map  <a-ө> LinkHints.activateModeWithQueue
+
+    map  ю enterFindMode
+    map  и performFind
+    map  И performBackwardsFind
+
+    map  кк goPrevious
+    map  ъъ goNext
+
+    map  нн copyCurrentUrl
+    map  нө LinkHints.activateModeToCopyLinkUrl
+
+    map  з openCopiedUrlInCurrentTab
+    map  З openCopiedUrlInNewTab
+
+    map  О nextTab
+    map  Р previousTab
+    map  аЭ nextTab
+    map  аэ previousTab
+    map  а0 firstTab
+    map  а₮ lastTab
+
+
+    map  Ц moveTabToNewWindow
+    map  э createTab
+    map  нэ duplicateTab
+    map  ч removeTab
+    map  Ч restoreTab
+
+    map  ү Vomnibar.activate
+    map  Ү Vomnibar.activateInNewTab
+
+    map  Э Vomnibar.activateTabSelection
+
+    map  м Vomnibar.activateBookmarks
+    map  М Vomnibar.activateBookmarksInNewTab
+
+    map  аө nextFrame
+
+    map  т Marks.activateCreateMode
+    map  = Marks.activateGotoMode
+
+    map  <a-з> togglePinTab
+
+    map  ЬЬ moveTabLeft
+    map  ВВ moveTabRight
+
+    map  с enterVisualMode
+    map  С enterVisualLineMode
