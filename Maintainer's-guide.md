@@ -13,7 +13,7 @@ Process for handling tickets and pull requests
 
 ## How to release Vimium to the Chrome Store
 
-This process is currently only done by Phil or Ilya.
+This process is currently only done by Phil, Ilya or Steve.
 
 1. Increment the version number in manifest.json
 2. Update the Changelog in README.md
@@ -25,8 +25,12 @@ This process is currently only done by Phil or Ilya.
 
         git tag -a v1.45 -m "v1.45 release"
 
-5. Run `cake package`
-6. Take the distributable found in `dist` and upload it
+5. Push the new tag to the appropriate remote
+
+        git push origin v1.45
+
+6. Run `cake package`
+7. Take the distributable found in `dist` and upload it
    [here](https://chrome.google.com/webstore/developer/dashboard)
-7. Update the description in the Chrome store to include the latest version's release notes
-8. Celebrate
+8. Update the description in the Chrome store to include the latest version's release notes
+9. Celebrate
