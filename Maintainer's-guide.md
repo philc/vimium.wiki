@@ -15,7 +15,8 @@ Process for handling tickets and pull requests
 
 This process is currently only done by Phil, Ilya or Steve.
 
-1. Increment the version number in manifest.json
+1. Increment the version number in manifest.json. If the major and/or minor version number changes, then users will be notified about the new release;
+   otherwise they will not.  `1.45` and `1.45.0` are taken to be identical, so for patch releases start with `1.45.1`.
 2. Update the Changelog in README.md
 
     You can see a summary of commits since the last version: `git log --oneline v1.45..`
