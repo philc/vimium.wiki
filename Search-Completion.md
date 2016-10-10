@@ -54,3 +54,13 @@ class DuckDuckGo extends RegexpEngine
 ```
 
 For details and more examples, see [here](https://github.com/philc/vimium/blob/master/background_scripts/completion_engines.coffee).
+
+## Completion for default search
+
+Search completion is available for custom search engines only, not for the default search engine.
+Nevertheless, you can get search completion for your default search engine by adding it also as a custom search engine.  For example:
+
+```
+g: https://www.google.com/search?q=%s Google
+```
+
