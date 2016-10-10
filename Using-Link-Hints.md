@@ -41,8 +41,6 @@ Some tips for filtered hints:
 
 ## Hidden Hint Markers
 
-(Vimium 1.57+ only.)
-
 Sometimes, one hint marker obscures another.  Use `<Space>` to rotate the stacking order.
 
 If you use filtered hints, you'll have to add a modifier (e.g. `<c-Space>`).
