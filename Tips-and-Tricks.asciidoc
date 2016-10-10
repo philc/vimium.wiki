@@ -99,7 +99,7 @@ map <c-]> passNextKey
 
 Now, `<c-]><Escape>` passes the `<Escape>` key to the web page itself.  In the case of Facebook, this closes the Messenger popup.
 
-### Muting tabs
+### Muting Audio
 
 (Vimium 1.57+ only.)
 
@@ -114,4 +114,26 @@ In the first case, if there are any audible unmuted tabs then they are muted.  O
 
 The second case is the same as the first, except that the current tab is excluded from consideration.
 
+### Key Mapping
+
+(This only applies to releases after 1.57, exclusive.)
+
+In the *Custom key mappings* input on the options page, you can also do key
+translation (for some modes).
+
+Key translation applies to normal mode, visual mode and detection of `Escape`.
+
+```
+# Apparently, this works better on Brazilian keyboards.  When "ç" is entered,
+# it is treated as "l":
+mapkey ç l
+
+# Add additional mappings for Escape:
+mapkey <c-c> <c-[>
+
+# Disable <c-[>:
+mapkey <c-[> <anyOldJunk>
+```
+
+Only single-key mappings are supported.
 
