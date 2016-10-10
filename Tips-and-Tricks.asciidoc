@@ -93,8 +93,6 @@ Now, `<c-]><Escape>` passes the `<Escape>` key to the web page itself.  In the c
 
 ### Muting Audio
 
-(Vimium 1.57+ only.)
-
 The `toggleMuteTab` command mutes or unmutes the current tab.  There are also two advanced forms of this command:
 
 ```
