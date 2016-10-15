@@ -111,14 +111,14 @@ The second case is the same as the first, except that the current tab is exclude
 In the *Custom key mappings* input on the options page, you can also do key
 translation (for some modes).
 
-Key translation applies to normal mode, visual mode and detection of `Escape`.
+Key translation applies to normal mode, visual mode and the detection of `Escape` (for all modes).
 
 ```
 # Apparently, this works better on Brazilian keyboards.  When "ç" is entered,
 # it is treated as "l":
 mapkey ç l
 
-# Add additional mappings for Escape:
+# Add an additional mapping for Escape:
 mapkey <c-c> <c-[>
 
 # Disable <c-[>:
