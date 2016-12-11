@@ -11,8 +11,6 @@ Here are a couple of examples of how the vomnibar looks with search completion.
 
 ## Available completion engines
 
-The current list of completion engines (and the regular expressions which their search URLs must match) is available [here](https://github.com/smblott-github/vimium/blob/document-completion-engines/misc/completion_engines/completion_engines.md#completion-engines).
-
 Here is a list of some example custom search engines for which completion is available.
 
 ```
