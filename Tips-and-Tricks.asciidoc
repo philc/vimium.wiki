@@ -114,6 +114,24 @@ The `createTab` command can be used to create tabs with specific URLs; for examp
 map X createTab http://www.bbc.com/news
 ```
 
+### Disabling Pass Keys
+
+(This only applies to releases after 1.57, exclusive.)
+
+On sites like GMail, it is common to set pass keys in order to use the
+page's own keyboard shortcuts.  This makes Vimium's bindings
+inaccessible.
+
+The `passNextKey` command also be used to re-enter Vimium's normal mode, but without any pass keys defined:
+
+```
+# Execute just one Vimium normal-mode command.
+map \ passNextKey normal
+
+# Execute many Vimium normal-mode commands.
+map <c-}> passNextKey normal count=999999
+```
+
 ### Key Mapping
 
 (This only applies to releases after 1.57, exclusive.)
