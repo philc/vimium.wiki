@@ -1,3 +1,7 @@
+### Moving in the Vomnibar's list
+
+When the Vomnibar is open and there is a list of items, you can move down and up throw them with the `<Tab>`/`<Shift><Tab>` or `c-j`/`c-k` combinations.
+
 ### Recently-Visited Tabs
 
 When the Vomnibar is in tabs mode (bound to `T` by default), tabs are initially ordered by recency.  So:
