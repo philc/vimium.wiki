@@ -50,7 +50,7 @@ so: http://stackoverflow.com/search?q=%s StackOverflow
 su: http://superuser.com/search?q=%s SuperUser
 sh: http://symbolhound.com/?q=%s SymbolHound
 wa: http://www.wolframalpha.com/input/?i=%s Wolfram|Alpha
-gh: https://github.com/search?q=%s GitHub
+qw: https://www.qwant.com/?q=%s&t=all
 yt: http://www.youtube.com/results?search_query=%s YouTube
 imdb: http://www.imdb.com/find?s=all&q=%s IMDB
 trello: https://trello.com/search?q=%s Trello
