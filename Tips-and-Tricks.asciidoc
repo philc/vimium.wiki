@@ -126,7 +126,7 @@ On sites like GMail, it is common to set pass keys in order to use the
 page's own keyboard shortcuts.  This makes Vimium's bindings
 inaccessible.
 
-The `passNextKey` command also be used to re-enter Vimium's normal mode, but without any pass keys defined:
+The `passNextKey` command can also be used to re-enter Vimium's normal mode, but without any pass keys defined:
 
 ```
 # Execute just one Vimium normal-mode command.
