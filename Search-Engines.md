@@ -43,6 +43,7 @@ translate: http://translate.google.com/?source=osdd#auto|auto|%s Google Translat
 w: http://en.wikipedia.org/wiki/Special:Search?search=%s Wikipedia
 d: https://duckduckgo.com/?q=%s DuckDuckGo
 a: http://www.amazon.com/exec/obidos/external-search/?field-keywords=%s&mode=blended Amazon
+e: http://www.ebay.com/sch/%s eBay
 b: http://www.bing.com/search?setmkt=en-GB&q=%s Bing
 gh: https://github.com/search?q=%s GitHub
 hn: https://www.hnsearch.com/search#request/submissions&q=%s&start=0 HackerNews
