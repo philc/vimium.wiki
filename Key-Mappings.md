@@ -418,11 +418,11 @@ Contributed by [@giogziro95](https://github.com/giogziro95).
     map  >> moveTabRight
     map  ჭ moveTabToNewWindow
 
-**Note:** Because Georgian script doesn't have capital letters, some commands won't work with the _Georgian (QWERTY)_ layout included in Windows and macOS by default, and since some <kbd>Shift</kbd>+<kbd>Key</kbd> combinations give a blank output (do not type anything at all), it's impossible to make them work either. All commands work fine with _Georgian (QWERTY)_ on Linux since it uses a slightly different variant of the layout in which all <kbd>Shift</kbd>+<kbd>Key</kbd> combinations write a letter (some of which are Latin instead of typing nothing at all). For more details about the layout, see [this](https://en.wikipedia.org/wiki/Georgian_keyboard_layout#QWERTY_keyboard). 
+**Note:** Because Georgian script doesn't have capital letters, some commands won't work with the _Georgian (QWERTY)_ layout included in Windows and macOS by default, and since some <kbd>Shift</kbd>+<kbd>Key</kbd> combinations give a blank output (do not type anything at all), it's impossible to make them work either. All commands work fine with _Georgian (QWERTY)_ on Linux since it uses a slightly different variant of the layout in which all <kbd>Shift</kbd>+<kbd>Key</kbd> combinations write a letter, some of which are Latin (instead of typing nothing at all). For more details about the layout, see [this](https://en.wikipedia.org/wiki/Georgian_keyboard_layout#QWERTY_keyboard). 
 
 ### <a id='georgian-standard'></a>Standard Georgian Layout
 
-Even though it's standard, this layout is not widely used (almost nobody uses it), but if you do use it, feel free to add it. I might add it later sometime. More details can be found [here](https://en.wikipedia.org/wiki/Georgian_keyboard_layout#Standard_keyboard)
+Even though it's a standard, this layout is not widely used (almost nobody uses it), but if you do use it, feel free to add it. I might add it later sometime. More details about the layout can be found [here](https://en.wikipedia.org/wiki/Georgian_keyboard_layout#Standard_keyboard)
 
 **Note:** Similarly to _Georgian (QWERTY)_, <kbd>Shift</kbd>+<kbd>Key</kbd> combinations won't work on Windows and macOS.
 
