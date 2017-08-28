@@ -337,97 +337,85 @@ Contributed by [@giogziro95](https://github.com/giogziro95).
 
 ### <a id='georgian-qwerty'></a>Georgian (QWERTY) Layout
 
-    map  ? showHelp
+    map   ?     showHelp
 
-    map  ჯ scrollDown
-    map  კ scrollUp
-    map  <ც-ე> scrollDown
-    map  <ც-ყ> scrollUp
-    map  ჰ scrollLeft
-    map  ლ scrollRight
-    map  გგ scrollToTop
-    map  G scrollToBottom
-    map  ზH scrollToLeft
-    map  ზL scrollToRight
-    map  დ scrollPageDown
-    map  უ scrollPageUp
+    map   ჯ     scrollDown
+    map   კ     scrollUp
+    map   <c-ე> scrollDown
+    map   <c-ყ> scrollUp
+    map   ჰ     scrollLeft
+    map   ლ     scrollRight
+    map   გგ    scrollToTop
+    map   G     scrollToBottom
+    map   ზH    scrollToLeft
+    map   ზL    scrollToRight
+    map   დ     scrollPageDown
+    map   უ     scrollPageUp
 
-    map  H goBack
-    map  L goForward
-    map  გუ goUp
-    map  გU goToRoot
+    map   H     goBack
+    map   L     goForward
+    map   გუ    goUp
+    map   გU    goToRoot
 
-    map  რ reload
+    map   რ     reload
 
-    map  ყყ copyCurrentUrl
+    map   ყყ    copyCurrentUrl
 
-    map  პ openCopiedUrlInCurrentTab
-    map  P openCopiedUrlInNewTab
+    map   პ     openCopiedUrlInCurrentTab
+    map   P     openCopiedUrlInNewTab
 
-    map  ი enterInsertMode
-    map  ვ enterVisualMode
-    map  V enterVisualLineMode
+    map   ი     enterInsertMode
+    map   ვ     enterVisualMode
+    map   V     enterVisualLineMode
 
-    map  ფ LinkHints.activateMode
-    map  F LinkHints.activateModeToOpenInNewTab
-    map  <ა-ფ> LinkHints.activateModeWithQueue
-    map  ყფ LinkHints.activateModeToCopyLinkUrl
+    map   ფ     LinkHints.activateMode
+    map   F     LinkHints.activateModeToOpenInNewTab
+    map   <a-ფ> LinkHints.activateModeWithQueue
+    map   ყფ    LinkHints.activateModeToCopyLinkUrl
 
-    map  [[ goPrevious
-    map  ]] goNext
+    map   [[    goPrevious
+    map   ]]    goNext
 
-    map  გფ nextFrame
-    map  ფF mainFrame
+    map   გფ    nextFrame
+    map   ფF    mainFrame
 
-    map  გი focusInput
+    map   გი    focusInput
 
-    map  მ Marks.activateCreateMode
-    map  „ Marks.activateGotoMode
+    map   მ     Marks.activateCreateMode
+    map   „     Marks.activateGotoMode
 
-    map  / enterFindMode
-    map  ნ performFind
-    map  N performBackwardsFind
+    map   /     enterFindMode
+    map   ნ     performFind
+    map   N     performBackwardsFind
 
-    map  ო Vomnibar.activate
-    map  O Vomnibar.activateInNewTab
-    map  ბ Vomnibar.activateBookmarks
-    map  B Vomnibar.activateBookmarksInNewTab
-    map  გე Vomnibar.activateEditUrl
-    map  გE Vomnibar.activateEditUrlInNewTab
-    map  თ Vomnibar.activateTabSelection
+    map   ო     Vomnibar.activate
+    map   O     Vomnibar.activateInNewTab
+    map   ბ     Vomnibar.activateBookmarks
+    map   B     Vomnibar.activateBookmarksInNewTab
+    map   გე    Vomnibar.activateEditUrl
+    map   გE    Vomnibar.activateEditUrlInNewTab
+    map   თ     Vomnibar.activateTabSelection
 
-    map  ტ createTab
-    map  ხ removeTab
-    map  X restoreTab
-    map  ყტ duplicateTab
+    map   ტ     createTab
+    map   ხ     removeTab
+    map   X     restoreTab
+    map   ყტ    duplicateTab
 
-    map  ჟ previousTab
-    map  გთ previousTab
-    map  K nextTab
-    map  გტ nextTab
-    map  გ0 firstTab
-    map  გ$ lastTab
-    map  ^ visitPreviousTab
+    map   ჟ     previousTab
+    map   გთ    previousTab
+    map   K     nextTab
+    map   გტ    nextTab
+    map   გ0    firstTab
+    map   გ$    lastTab
+    map   ^     visitPreviousTab
 
-    map  <ა-პ> togglePinTab
-    map  <ა-m> toggleMuteTab
+    map   <a-პ> togglePinTab
+    map   <a-მ> toggleMuteTab
 
-    map  გს toggleViewSource
+    map   გს    toggleViewSource
 
-    map  << moveTabLeft
-    map  >> moveTabRight
-    map  ჭ moveTabToNewWindow
+    map   <<    moveTabLeft
+    map   >>    moveTabRight
+    map   ჭ     moveTabToNewWindow
 
-**Note:** Because Georgian script doesn't have capital letters, some commands won't work with the _Georgian (QWERTY)_ layout included in Windows and macOS by default, and since some <kbd>Shift</kbd>+<kbd>Key</kbd> combinations give a blank output (do not type anything at all), it's impossible to make them work either. All commands work fine with _Georgian (QWERTY)_ on Linux since it uses a slightly different variant of the layout in which all <kbd>Shift</kbd>+<kbd>Key</kbd> combinations write a letter, some of which are Latin (instead of typing nothing at all). For more details about the layout, see [this](https://en.wikipedia.org/wiki/Georgian_keyboard_layout#QWERTY_keyboard). 
-
-### <a id='georgian-standard'></a>Standard Georgian Layout
-
-Even though it's a standard, this layout is not widely used (almost nobody uses it), but if you do use it, feel free to add it. I might add it later sometime. More details about the layout can be found [here](https://en.wikipedia.org/wiki/Georgian_keyboard_layout#Standard_keyboard)
-
-**Note:** Similarly to _Georgian (QWERTY)_, <kbd>Shift</kbd>+<kbd>Key</kbd> combinations won't work on Windows and macOS.
-
-### <a id='georgian-mess'></a>Georgian (MESS) Layout
-
-This layout is typically used on some touch keyboards in mobile OSs; on the desktop, its adoption is low. Feel free to add if you use it. I might add this one later too.
-
-**Note:** Again, <kbd>Shift</kbd>+<kbd>Key</kbd> combinations won't work on Windows and macOS.
+**Note:** Because Georgian script doesn't have capital letters, some commands won't work with the Georgian (QWERTY) layout included in Windows and macOS by default, and since some <kbd>Shift</kbd>+<kbd>Key</kbd> combinations give a blank output (do not type anything at all), it's impossible to make them work either. All commands work fine with Georgian (QWERTY) on Linux since it uses a slightly different variant of the layout in which all <kbd>Shift</kbd>+<kbd>Key</kbd> combinations write a letter, some of which are Latin (instead of typing nothing at all). For more details about the layout, see [this](https://en.wikipedia.org/wiki/Georgian_keyboard_layout#QWERTY_keyboard).
