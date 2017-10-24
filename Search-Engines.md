@@ -50,6 +50,7 @@ hn: https://www.hnsearch.com/search#request/submissions&q=%s&start=0 HackerNews
 so: http://stackoverflow.com/search?q=%s StackOverflow
 su: http://superuser.com/search?q=%s SuperUser
 sh: http://symbolhound.com/?q=%s SymbolHound
+ud: https://www.urbandictionary.com/define.php?term=%s UrbanDictionary
 wa: http://www.wolframalpha.com/input/?i=%s Wolfram|Alpha
 qw: https://www.qwant.com/?q=%s&t=all
 yt: http://www.youtube.com/results?search_query=%s YouTube
