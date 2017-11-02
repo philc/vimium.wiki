@@ -1,6 +1,6 @@
 ### Moving in the Vomnibar's list
 
-When the Vomnibar is open and there is a list of items, you can move down and up throw them with the `<Tab>`/`<Shift><Tab>` or `c-j`/`c-k` combinations.
+When the Vomnibar is open and there is a list of items, you can move down and up through them with the `<Tab>`/`<Shift><Tab>` or `c-j`/`c-k` combinations.
 
 ### Recently-Visited Tabs
 
