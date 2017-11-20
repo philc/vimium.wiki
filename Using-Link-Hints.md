@@ -7,7 +7,7 @@ Vimium identifies clickable things on the current page, and puts a label beside
 each.  To activate a link, you enter the characters in the label associated
 with the thing you want to click.
 
-Although hints are shown in upper case, your type them in lower case.
+Although hints are shown in upper case, you type them in lower case.
 
 ## Filtered Hints
 On the options page, you can choose to use *filtered hints* instead of alphabet
