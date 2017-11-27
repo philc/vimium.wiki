@@ -1,3 +1,5 @@
+This page lists sets of key mappings to be used in specific contexts, including on non-Latin keyboard layouts. For information on writing your own mappings, see [README.md § Custom Key Mappings](https://github.com/philc/vimium#custom-key-mappings).
+
 To use any one of these mappings, copy their list of `map` commands and and paste it to _Vimium Options_ -> _Advanced Options_ -> _Custom Key mappings_.
 
 * [Emacs](#emacs)
