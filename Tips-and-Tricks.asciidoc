@@ -119,7 +119,18 @@ map X createTab incognito
 map X createTab window http://www.bbc.com/news https://twitter.com/
 ```
 
-(The latter three forms are only supported in 1.62+.)
+### Swapping global and local marks
+
+In Vim, upper-case letters are global marks, whereas lower-case letters are local marks.
+
+In a browser, global marks are arguably more useful than local marks.  Therefore, Vimium allows you to swap these two:
+
+```
+map X Marks.activateCreateMode swap
+map Y Marks.activateGotoMode swap
+```
+
+With these mappings, lower-case letters are taken to be global marks, and vice versa.
 
 ### Disabling Pass Keys
 
