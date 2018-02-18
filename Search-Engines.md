@@ -66,7 +66,8 @@ rb: https://www.omniref.com/?q=%s
 home: https://www.google.com/maps/dir/INPUT+YOUR+ADDRESS/%s
 
 # Use google to search the current site you're on
-site: javascript:location='http://www.google.com/search?num=100&q=site:'%20+%20escape(location.hostname)%20+%20'%20%S'%20;%20void%200
+site: javascript:location='http://www.google.com/search?num=100&q=site:'+escape(location.hostname)+'+%s'
+
 ```
 
 Additional sites with suggestions:
