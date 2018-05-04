@@ -3,6 +3,7 @@ This page lists sets of key mappings to be used in specific contexts, including 
 To use any one of these mappings, copy their list of `map` commands and and paste it to _Vimium Options_ -> _Advanced Options_ -> _Custom Key mappings_.
 
 * [Emacs](#emacs)
+* [Kakoune](#kakoune)
 * [Russian](#russian-language-keyboards)
 * [Bulgarian](#bulgarian-language-keyboards)
 * [Hebrew](#hebrew-language-keyboards)
@@ -36,6 +37,19 @@ but this very well might not parse correctly. I didn't test them since they work
 ---
 
 :bulb: **See also:** [full set of Emacs-style key bindings for Vimium](https://gist.github.com/jaswrks/c27a2e84c49105a41df6) by [@jaswsinc](https://github.com/jaswrks)
+
+# <a id='kakoune'></a>Kakoune
+
+Contributed by [@staab](https://github.com/staab).
+
+    map ge scrollToBottom
+    map <c-u> scrollPageUp
+    map <c-d> scrollPageDown
+    map ga visitPreviousTab
+    map x enterVisualMode
+    map X enterVisualLineMode
+    map d removeTab
+    map D restoreTab
 
 # <a id='russian'></a>Russian Language Keyboards
 
