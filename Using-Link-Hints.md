@@ -22,7 +22,7 @@ alphabet hints you need to wait to see what label is chosen for a link).
 
 Some tips for filtered hints:
 
-- There is always an *active hint*, it's digits are all shaded.  Hitting
+- There is always an *active hint*, its digits are all shaded.  Hitting
   `<Enter>` at any point activates the active hint.
 
 - You can use `<Tab>` to change the active hint.  For example, if the active
