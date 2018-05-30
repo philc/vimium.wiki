@@ -1,5 +1,5 @@
-Alternative Vimium for Firefox
-https://addons.mozilla.org/en-us/firefox/addon/vimfx/
+Vimium for Firefox
+https://addons.mozilla.org/en-US/firefox/addon/vimium-ff/
 
 VimOperate for Opera
 https://addons.opera.com/en/extensions/details/vimoperate/
