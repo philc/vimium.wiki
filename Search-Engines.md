@@ -14,10 +14,10 @@ Each search engine consists of a keyword and a search URL.  `%s` in the search U
 
 ```
 # This is a comment.
-keyword: https://www.google.ie/search?q=%s
+keyword: https://www.google.ie/search?q=%s
 
 # Custom search engines can have descriptions.
-g: https://www.google.ie/search?q=%s Google search
+g: https://www.google.ie/search?q=%s Google search
 
 ```
 
@@ -39,39 +39,36 @@ g: https://www.google.com/search?q=%s Google
 gi: https://www.google.com/search?tbm=isch&q=%s Google Images
 gm: https://www.google.com/maps?q=%s Google Maps
 recent: https://www.google.com/search?hl=en&tbo=1&tbs=qdr:y&q=%s Google (last year only)
-translate: http://translate.google.com/?source=osdd#auto|auto|%s Google Translator
-w: http://en.wikipedia.org/wiki/Special:Search?search=%s Wikipedia
+translate: https://translate.google.com/?source=osdd#auto|auto|%s Google Translator
+w: https://en.wikipedia.org/wiki/Special:Search?search=%s Wikipedia
 d: https://duckduckgo.com/?q=%s DuckDuckGo
-a: http://www.amazon.com/exec/obidos/external-search/?field-keywords=%s&mode=blended Amazon
-e: http://www.ebay.com/sch/?_nkw=%s eBay
-b: http://www.bing.com/search?setmkt=en-GB&q=%s Bing
+a: https://www.amazon.com/exec/obidos/external-search/?field-keywords=%s&mode=blended Amazon
+e: https://www.ebay.com/sch/?_nkw=%s eBay
+b: https://www.bing.com/search?setmkt=en-GB&q=%s Bing
 gh: https://github.com/search?q=%s GitHub
 hn: https://www.hnsearch.com/search#request/submissions&q=%s&start=0 HackerNews
-so: http://stackoverflow.com/search?q=%s StackOverflow
-su: http://superuser.com/search?q=%s SuperUser
+so: https://stackoverflow.com/search?q=%s StackOverflow
+su: https://superuser.com/search?q=%s SuperUser
 sh: http://symbolhound.com/?q=%s SymbolHound
 ud: https://www.urbandictionary.com/define.php?term=%s UrbanDictionary
-wa: http://www.wolframalpha.com/input/?i=%s Wolfram|Alpha
+wa: https://www.wolframalpha.com/input/?i=%s Wolfram|Alpha
 qw: https://www.qwant.com/?q=%s&t=all
-yt: http://www.youtube.com/results?search_query=%s YouTube
-imdb: http://www.imdb.com/find?s=all&q=%s IMDB
+yt: https://www.youtube.com/results?search_query=%s YouTube
+imdb: https://www.imdb.com/find?s=all&q=%s IMDB
 trello: https://trello.com/search?q=%s Trello
-search.creativecommons.org: http://search.creativecommons.org/?q=%s
-search.yahoo.com: http://search.yahoo.com/search?p=%s&ei=UTF-8
-
-# omniref (ruby documentation)
-rb: https://www.omniref.com/?q=%s
+search.creativecommons.org: https://ccsearch.creativecommons.org/?search_fields=title&search_fields=creator&search_fields=tags&search=%s
+search.yahoo.com: https://search.yahoo.com/search?p=%s&ei=UTF-8
 
 # Find your way from your home to places using Google Maps
 home: https://www.google.com/maps/dir/INPUT+YOUR+ADDRESS/%s
 
 # Use google to search the current site you're on
-site: javascript:location='http://www.google.com/search?num=100&q=site:'+escape(location.hostname)+'+%s'
+site: javascript:location='https://www.google.com/search?num=100&q=site:'+escape(location.hostname)+'+%s'
 
 ```
 
 Additional sites with suggestions:
 
 * https://github.com/daturkel/custom-search-engines
-* http://lifehacker.com/5971715/five-custom-searches-you-should-enable-in-your-browser-right-now
-* http://www.minterest.org/how-to-create-custom-search-engines-google-chrome/
+* https://lifehacker.com/5971715/five-custom-searches-you-should-enable-in-your-browser-right-now
+* https://www.minterest.com/how-to-create-custom-search-engines-google-chrome/
