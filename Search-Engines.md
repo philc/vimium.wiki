@@ -9,7 +9,8 @@ Your search engines and their shortcuts can be edited on Vimium's options page.
 
 ## Syntax
 
-Each search engine consists of a keyword and a search URL.  `%s` in the search URL will be replaced with your search terms.
+Each search engine consists of a keyword and a search URL.  `%s` or `%S` in the search URL will be replaced with your search terms. If `%s` is used, then the terms
+will be URI encoded, with `%S` they will not.
 
 
 ```
