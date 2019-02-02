@@ -61,7 +61,7 @@ search.creativecommons.org: https://ccsearch.creativecommons.org/?search_fields=
 search.yahoo.com: https://search.yahoo.com/search?p=%s&ei=UTF-8
 
 # Find your way from your home to places using Google Maps
-home: https://www.google.com/maps/dir/INPUT+YOUR+ADDRESS/%s
+home: https://www.google.com/maps/dir/home/%s
 
 # Use google to search the current site you're on
 site: javascript:location='https://www.google.com/search?num=100&q=site:'+escape(location.hostname)+'+%s'
