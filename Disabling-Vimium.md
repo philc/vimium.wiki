@@ -18,6 +18,12 @@ Here's a more complete exclusion rule example for GMail:
 
 ![GMail Exclusion](https://cloud.githubusercontent.com/assets/2641335/7896330/6b4ede68-06ad-11e5-9e8b-791e06b0ec32.png)
 
+Here's a version that you can copy/paste:
+
+```
+?jkpxercgils#uld/
+```
+
 ### Wholly Disable Vimium on a Site
 
 If the list of excluded keys is *empty*, then Vimium is wholly disabled; for example:
