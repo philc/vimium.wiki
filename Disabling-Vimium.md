@@ -21,7 +21,7 @@ Here's a more complete exclusion rule example for GMail:
 Here's a version that you can copy/paste:
 
 ```
-?jkpxercgils#uld/
+?jkpxercgils#uld/`
 ```
 
 ### Wholly Disable Vimium on a Site
