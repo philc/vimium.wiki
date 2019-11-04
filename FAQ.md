@@ -39,3 +39,7 @@ The New-Tab Page now supports Chrome extensions. Chrome focuses the omnibox when
 ### Why can't I remap Ctrl-N and similar keys on Linux and Windows?
 
 Chrome won't let extensions like Vimium interfere with certain application-level key bindings.
+
+### Why the scrolling behavior is so odd on my Linux?
+
+Some Linux systems have applied Wayland, while Firefox can not work prefectly on Wayland (up to Firefox 70.0.1, tested on 2019-11-04). Therefore, please download an official version of Firefox (instead of those in systems' software repositories) and then it will run on X11 mode. For more discussions, please see [#3386](https://github.com/philc/vimium/issues/3386).
