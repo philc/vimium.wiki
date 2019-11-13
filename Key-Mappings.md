@@ -107,7 +107,7 @@ Updated by [@tmp6154](https://github.com/tmp6154).
     map  п; lastTab
 
 
-    map  ц moveTabToNewWindow
+    map  Ц moveTabToNewWindow
     map  е createTab
     map  не duplicateTab
     map  ч removeTab
