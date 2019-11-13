@@ -42,4 +42,8 @@ Chrome won't let extensions like Vimium interfere with certain application-level
 
 ### Why the scrolling behavior is so odd on my Linux?
 
-Some Linux systems have applied Wayland, while Firefox can not work prefectly on Wayland (up to Firefox 70.0.1, tested on 2019-11-04). Therefore, please download an official version of Firefox (instead of those in systems' software repositories) and then it will run on X11 mode. For more discussions, please see [#3386](https://github.com/philc/vimium/issues/3386).
+Some Linux systems have applied Wayland, while Firefox can not work prefectly on Wayland (up to Firefox 70.0.1, tested on 2019-11-04) and it will fail to detect repeated keys. Therefore, please download an official version of Firefox (instead of those in systems' software repositories) and then it will run on X11 mode.
+
+Some systems may use a script to setup environment variables and then run Firefox, but if a script writes `export MOZ_USE_XINPUT2=1`, then the detection will also fail. In this case please modify the script and ensure `MOZ_USE_XINPUT2` is empty or `0`.
+
+For more discussions, please see [#3386](https://github.com/philc/vimium/issues/3386).
