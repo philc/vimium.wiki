@@ -38,6 +38,10 @@ In omni mode (`o` or `O`), when the Vomnibar is initially opened, `<Tab>` opens 
 
 Similarly, for custom search engines, immediately after launching the custom search engine, `<Tab>` opens a list of recent queries with that search engine.
 
+### Editing the URL of a history item in Vomnibar
+
+If you select an item from your history in the Vomnibar, you can manually edit its URL by typing Ctrl-Enter.
+
 ### Keyboard shortcuts for custom search engines
 
 Custom search engines can be launched directly with keyboard shortcuts (that is, without the need to open the Vomnibar and enter the search engine's keyword followed by `<Space>`).  Here are a couple of examples.
