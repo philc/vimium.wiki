@@ -9,6 +9,7 @@ To use any one of these mappings, copy their list of `map` commands and and past
 * [Hebrew](#hebrew-language-keyboards)
 * [Mongolian](#mongolian-language-keyboards)
 * [Georgian](#georgian-language-keyboards)
+* [Armenian](#armenian-language-keyboards)
 
 # <a id='emacs'></a>Emacs
 
@@ -435,3 +436,83 @@ Contributed by [@giogziro95](https://github.com/giogziro95).
     map   ჭ     moveTabToNewWindow
 
 **Note:** Because Georgian script doesn't have capital letters, some commands won't work with the Georgian (QWERTY) layout included in Windows and macOS by default, and since some <kbd>Shift</kbd>+<kbd>Key</kbd> combinations give a blank output (do not type anything at all), it's impossible to make them work either. All commands work fine with Georgian (QWERTY) on Linux since it uses a slightly different variant of the layout in which all <kbd>Shift</kbd>+<kbd>Key</kbd> combinations write a letter, some of which are Latin (instead of typing nothing at all). For more details about the layout, see [this](https://en.wikipedia.org/wiki/Georgian_keyboard_layout#QWERTY_keyboard).
+
+# <a id='armenian'></a>Armenian Language Keyboards
+
+Contributed by [@f-person](https://github.com/f-person).
+
+    map  , showHelp
+    map  յ scrollDown
+    map  կ scrollUp
+    map  հ scrollLeft
+    map  լ scrollRight
+    map  գգ scrollToTop
+    map  գ scrollToBottom
+    map  զՀ scrollToLeft	
+    map  զԼ scrollToRight	
+
+    map  դ scrollPageDown
+    map  ւ scrollPageUp
+    map  ռ reload
+    map  գս toggleViewSource
+
+    map  ի enterInsertMode
+
+    map  Հ goBack
+    map  Լ goForward
+    map  գւ goUp
+    map  գՒ goToRoot
+
+    map  գի focusInput
+
+    map  ա LinkHints.activateMode
+    map  Ա LinkHints.activateModeToOpenInNewTab
+    map  <ա-ա> LinkHints.activateModeWithQueue
+
+    map  / enterFindMode
+    map  ն performFind
+    map  Ն performBackwardsFind
+
+    map  խխ goPrevious
+    map  ծծ goNext
+
+    map  ըը copyCurrentUrl
+    map  ըֆ LinkHints.activateModeToCopyLinkUrl
+
+    map  պ openCopiedUrlInCurrentTab
+    map  ՊՂ openCopiedUrlInNewTab
+
+    map  Կ nextTab
+    map  Յ previousTab
+    map  գտ nextTab
+    map  գՏ previousTab
+    map  գէ firstTab
+    map  գ; lastTab
+
+
+    map  Ո moveTabToNewWindow
+    map  տ createTab
+    map  ըտ duplicateTab
+    map  ղ removeTab
+    map  Ղ restoreTab
+
+    map  օ Vomnibar.activate
+    map  Օ Vomnibar.activateInNewTab
+
+    map  Տ Vomnibar.activateTabSelection
+
+    map  բ Vomnibar.activateBookmarks
+    map  Բ Vomnibar.activateBookmarksInNewTab
+
+    map  գֆ nextFrame
+
+    map  մ Marks.activateCreateMode
+    map  ՝ Marks.activateGotoMode
+
+    map  <ֆ-պ> togglePinTab
+
+    map  «« moveTabLeft
+    map  »» moveTabRight
+
+    map  վ enterVisualMode
+    map  Վ enterVisualLineMode
