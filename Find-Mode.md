@@ -4,7 +4,7 @@ To search, first press `/` then the search expression followed by `<Enter>`. You
 
 Tips
 ----
-* Find queries are global and persistent -- if you search for 'test' in one tab, pressing `n` on any other tab will search for 'test' as well.
+* Find queries are persistent and scoped to a tab -- if you search for 'test' in a tab and later return to it, pressing `n` will search for the next instance of 'test' on the page.
 * If your search matches the contents of an input whose contents you wish to modify, press `<Esc>` to enter insert mode and begin editing.
 * Find queries have a history.  Use `<Up>` and `<Down>` to re-use previous queries.
 
