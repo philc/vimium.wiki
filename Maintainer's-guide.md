@@ -34,4 +34,5 @@ This process is currently only done by Phil, Ilya or Steve.
 7. Take the distributable found in `dist` and upload it
    [here](https://chrome.google.com/webstore/developer/dashboard)
 8. Update the description in the Chrome store to include the latest version's release notes
+9. Upload to the Firefox addons store [here](https://addons.mozilla.org/en-US/developers/addon/vimium-ff/edit).
 9. Celebrate
