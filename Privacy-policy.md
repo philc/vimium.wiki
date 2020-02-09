@@ -1,0 +1,1 @@
+Vimium does not handle or transmit user data.
