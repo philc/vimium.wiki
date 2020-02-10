@@ -181,3 +181,12 @@ The reload command can be used to request that the cache be bypassed:
 map R reload hard
 ```
 
+### Move this tab to end/first
+
+Move current tab to rightmost (or leftmost)
+
+```
+map <a-,> moveTabLeft count=99
+map <a-.> moveTabRight count=99
+```
+
