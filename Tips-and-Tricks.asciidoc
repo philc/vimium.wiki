@@ -44,7 +44,7 @@ If you select an item from your history in the Vomnibar, you can manually edit i
 
 ### Hovering over links using LinkHints
 
-The "linkHints.activateMode" command takes an optional "action" argument, which allows for actions other than "click". You can bind these actions to separate hotkeys. Here's an example:
+The `LinkHints.activateMode` command takes an optional "action" argument, which allows for actions other than "click". You can bind these actions to separate hotkeys. Here's an example:
 
 ```
 map X LinkHints.activateMode action=hover
