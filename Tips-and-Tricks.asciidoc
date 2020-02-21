@@ -42,6 +42,16 @@ Similarly, for custom search engines, immediately after launching the custom sea
 
 If you select an item from your history in the Vomnibar, you can manually edit its URL by typing Ctrl-Enter.
 
+### Hovering over links using LinkHints
+
+The "linkHints.activateMode" command takes an optional "action" argument, which allows for actions other than "click". You can bind these actions to separate hotkeys. Here's an example:
+
+```
+map X LinkHints.activateMode action=hover
+map X LinkHints.activateMode action=focus
+map X LinkHints.activateMode action=copy-text
+```
+
 ### Keyboard shortcuts for custom search engines
 
 Custom search engines can be launched directly with keyboard shortcuts (that is, without the need to open the Vomnibar and enter the search engine's keyword followed by `<Space>`).  Here are a couple of examples.
