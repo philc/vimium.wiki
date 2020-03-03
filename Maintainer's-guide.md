@@ -30,7 +30,7 @@ This process is currently only done by Phil, Ilya or Steve.
 
         git push origin v1.45
 
-6. Run `cake package`
+6. Run `./make.js package`
 7. Take the distributable found in `dist` and upload it
    [here](https://chrome.google.com/webstore/developer/dashboard)
 8. Update the description in the Chrome store to include the latest version's release notes
