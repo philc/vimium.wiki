@@ -1,4 +1,3 @@
-# Fancy
 
 ## [https://github.com/dracula/vimium](https://github.com/dracula/vimium)
 
