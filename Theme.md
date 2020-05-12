@@ -18,3 +18,8 @@
 ## [https://github.com/nicholaspham2311/vimium_dark_theme](https://github.com/nicholaspham2311/vimium_dark_theme)
 
 ![Vomnibar Screenshot](https://github.com/nicholaspham2311/vimium_dark_theme/blob/master/img/2020-02-25_15-09_1.png)
+
+## [https://github.com/Foldex/vimium-dark-themes](https://github.com/Foldex/vimium-dark-themes)
+![Vomnibar Screenshot](https://raw.githubusercontent.com/Foldex/vimium-dark-themes/master/captures/tomorrow_omni.png)
+![Vomnibar Screenshot](https://raw.githubusercontent.com/Foldex/vimium-dark-themes/master/captures/nord_omni.png)
+![Vomnibar Screenshot](https://raw.githubusercontent.com/Foldex/vimium-dark-themes/master/captures/doom_one_omni.png)
