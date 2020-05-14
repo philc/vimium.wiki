@@ -23,3 +23,4 @@
 ![Vomnibar Screenshot](https://raw.githubusercontent.com/Foldex/vimium-dark-themes/master/captures/tomorrow_omni.png)
 ![Vomnibar Screenshot](https://raw.githubusercontent.com/Foldex/vimium-dark-themes/master/captures/nord_omni.png)
 ![Vomnibar Screenshot](https://raw.githubusercontent.com/Foldex/vimium-dark-themes/master/captures/doom_one_omni.png)
+![Vomnibar Screenshot](https://raw.githubusercontent.com/Foldex/vimium-dark-themes/master/captures/monokai_omni.png)
