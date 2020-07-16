@@ -24,3 +24,7 @@
 ![Vomnibar Screenshot](https://raw.githubusercontent.com/Foldex/vimium-dark-themes/master/captures/nord_omni.png)
 ![Vomnibar Screenshot](https://raw.githubusercontent.com/Foldex/vimium-dark-themes/master/captures/doom_one_omni.png)
 ![Vomnibar Screenshot](https://raw.githubusercontent.com/Foldex/vimium-dark-themes/master/captures/monokai_omni.png)
+
+## [Vimium Gruvbox Dark theme](https://github.com/BachoSeven/dotfiles/tree/master/.config/brave_plugins/cfg/Vimium-Gruvbox-Dark)
+![Vomnibar_Screenshot](https://raw.githubusercontent.com/BachoSeven/dotfiles/master/.config/brave_plugins/cfg/Vimium-Gruvbox-Dark/screens/hints.png)
+![Hints_screenshot](https://raw.githubusercontent.com/BachoSeven/dotfiles/master/.config/brave_plugins/cfg/Vimium-Gruvbox-Dark/screens/hints.png)
