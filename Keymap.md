@@ -1,4 +1,4 @@
-`j, <c-e>`	Scroll down
+`j, <c-e>`	Scroll down<br/>
 `k, <c-y>`	Scroll up
 gg		Scroll to the top of the page
 G		Scroll to the bottom of the page
