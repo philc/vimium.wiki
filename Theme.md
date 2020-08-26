@@ -40,14 +40,14 @@
 
 ---
 
-## [Vimium Gruvbox Dark theme](https://github.com/BachoSeven/dotfiles/tree/master/.config/brave_plugins/cfg/Vimium-Gruvbox-Dark)
-![Vomnibar_Screenshot](https://raw.githubusercontent.com/BachoSeven/dotfiles/master/.config/brave_plugins/cfg/Vimium-Gruvbox-Dark/screens/vomnibar.png)
-![Hints_screenshot](https://raw.githubusercontent.com/BachoSeven/dotfiles/master/.config/brave_plugins/cfg/Vimium-Gruvbox-Dark/screens/hints.png)
+## [Vimium Gruvbox Dark theme](https://github.com/BachoSeven/dotfiles/tree/master/.config/browser/cfg/Vimium-Gruvbox-Dark)
+![Vomnibar_Screenshot](https://raw.githubusercontent.com/BachoSeven/dotfiles/master/.config/browser/cfg/Vimium-Gruvbox-Dark/screens/vomnibar.png)
+![Hints_screenshot](https://raw.githubusercontent.com/BachoSeven/dotfiles/master/.config/browser/cfg/Vimium-Gruvbox-Dark/screens/hints.png)
 
 ---
 
-## [Vimium Solarized Dark Theme](https://github.com/BachoSeven/dotfiles/tree/master/.config/brave_plugins/cfg/Vimium-Solarized-Dark)
-![Vomnibar_Screenshot](https://raw.githubusercontent.com/BachoSeven/dotfiles/master/.config/brave_plugins/cfg/Vimium-Solarized-Dark/screens/vomnibar.png)
-![Hints_screenshot](https://raw.githubusercontent.com/BachoSeven/dotfiles/master/.config/brave_plugins/cfg/Vimium-Solarized-Dark/screens/hints.png)
+## [Vimium Solarized Dark Theme](https://github.com/BachoSeven/dotfiles/tree/master/.config/browser/cfg/Vimium-Solarized-Dark)
+![Vomnibar_Screenshot](https://raw.githubusercontent.com/BachoSeven/dotfiles/master/.config/browser/cfg/Vimium-Solarized-Dark/screens/vomnibar.png)
+![Hints_screenshot](https://raw.githubusercontent.com/BachoSeven/dotfiles/master/.config/browser/cfg/Vimium-Solarized-Dark/screens/hints.png)
 
 ---
