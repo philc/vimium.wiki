@@ -1,4 +1,3 @@
-# Using Link Hints
 Link hints are used for activating links with keystrokes.
 
 ## Alphabet Hints
