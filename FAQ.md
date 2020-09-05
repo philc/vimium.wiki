@@ -9,6 +9,7 @@ You can also view and edit all of the sites for which Vimium has been disabled o
 Visit `chrome://extensions`, and tick the box *Allow access to file URLs* next to Vimium.
 
 (Some users have reported that you need to untick then retick this flag when Vimium upgrades.)
+
 (The box *Allow access to file URLs* moved to extension `Details`)
 
 ### Why doesn't Vimium work on the Chrome Store or URLs starting with chrome://?
