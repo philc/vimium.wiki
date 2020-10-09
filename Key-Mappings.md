@@ -4,6 +4,7 @@ To use any one of these mappings, copy their list of `map` commands and and past
 
 * [Emacs](#emacs)
 * [Kakoune](#kakoune)
+* [Workman](#Workman)
 * [Russian](#russian-language-keyboards)
 * [Bulgarian](#bulgarian-language-keyboards)
 * [Hebrew](#hebrew-language-keyboards)
@@ -51,6 +52,24 @@ Contributed by [@staab](https://github.com/staab).
     map X enterVisualLineMode
     map d removeTab
     map D restoreTab
+
+# <a id='Workman'></a>Workman
+
+Contributed by [@scribbles](https://github.com/scribbles).
+
+    map n j
+    map N J
+    map e k
+    map E K
+    map o l
+    map O L
+    map k n
+    map K N
+    map u i
+    map U I
+    map r e
+    map R E
+    
 
 # <a id='russian'></a>Russian Language Keyboards
 
