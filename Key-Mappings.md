@@ -11,6 +11,7 @@ To use any one of these mappings, copy their list of `map` commands and and past
 * [Mongolian](#mongolian-language-keyboards)
 * [Georgian](#georgian-language-keyboards)
 * [Armenian](#armenian-language-keyboards)
+* [Greek](#greek-language-keyboards)
 
 # <a id='emacs'></a>Emacs
 
@@ -535,3 +536,77 @@ Contributed by [@f-person](https://github.com/f-person).
 
     map  վ enterVisualMode
     map  Վ enterVisualLineMode
+
+# <a id='greek'></a>Greek Language Keyboards
+
+Contributed by [@teotsi](https://github.com/teotsi).
+
+
+    map  ξ scrollDown
+    map  κ scrollUp
+    map  η scrollLeft
+    map  λ scrollRight
+    map  γγ scrollToTop
+    map  Γ scrollToBottom
+    map  ζΗ scrollToLeft
+    map  ζΛ scrollToRight
+
+    map  δ scrollPageDown
+    map  θ scrollPageUp
+    map  ρ reload
+    map  γσ toggleViewSource
+
+    map  ι enterInsertMode
+
+    map  Η goBack
+    map  Λ goForward
+    map  γθ goUp
+    map  γΘ goToRoot
+
+    map  γι focusInput
+
+    map  φ LinkHints.activateMode
+    map  Φ LinkHints.activateModeToOpenInNewTab
+    map  <a-φ> LinkHints.activateModeWithQueue
+
+    map  ν performFind
+    map  Ν performBackwardsFind
+
+    map  υυ copyCurrentUrl
+    map  υφ LinkHints.activateModeToCopyLinkUrl
+
+    map  π openCopiedUrlInCurrentTab
+    map  Π openCopiedUrlInNewTab
+
+    map  Κ nextTab
+    map  Ξ previousTab
+    map  γτ nextTab
+    map  γΤ previousTab
+    map  γ0 firstTab
+    map  γ$ lastTab
+
+
+    map  τ createTab
+    map  υτ duplicateTab
+    map  χ removeTab
+    map  Χ restoreTab
+
+    map  ο Vomnibar.activate
+    map  Ο Vomnibar.activateInNewTab
+
+    map  Τ Vomnibar.activateTabSelection
+
+    map  β Vomnibar.activateBookmarks
+    map  Β Vomnibar.activateBookmarksInNewTab
+
+    map  γφ nextFrame
+
+    map  μ Marks.activateCreateMode
+
+    map  <a-π> togglePinTab
+
+    map  << moveTabLeft
+    map  >> moveTabRight
+
+    map  ω enterVisualMode
+    map  Ω enterVisualLineMode
