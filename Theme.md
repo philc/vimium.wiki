@@ -51,3 +51,9 @@
 ![Hints_screenshot](https://raw.githubusercontent.com/BachoSeven/dotfiles/master/.config/browser/cfg/Vimium-Solarized-Dark/screens/hints.png)
 
 ---
+
+## [https://github.com/ghzliahlam/vimium-custom-dark-theme](https://github.com/ghzliahlam/vimium-custom-dark-theme)
+![Vomnibar_Screenshot](https://user-images.githubusercontent.com/52131706/103002507-9d694c00-4561-11eb-800f-c7b6c516dfed.png)
+![Hints_screenshot](https://user-images.githubusercontent.com/52131706/103002449-888cb880-4561-11eb-80ac-42d713ce00be.png)
+
+---
