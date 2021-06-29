@@ -17,7 +17,7 @@
 
 ---
 
-## [https://github.com/ysjn/vimium-simply-dark](https://github.com/ysjn/vimium-simply-dark)
+## [https://github.com/chowie/vimium-tomorrow-night-theme](https://github.com/chowie/vimium-tomorrow-night-theme)
 
 ![Vomnibar Screenshot](https://github.com/chowie/vimium-tomorrow-night-theme/blob/master/images/vimium-tomorrow-night-screenshot.png)
 
