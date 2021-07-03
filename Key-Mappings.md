@@ -58,18 +58,18 @@ Contributed by [@staab](https://github.com/staab).
 
 Contributed by [@scribbles](https://github.com/scribbles).
 
-    map n j
-    map N J
-    map e k
-    map E K
-    map o l
-    map O L
-    map k n
-    map K N
-    map u i
-    map U I
-    map r e
-    map R E
+    mapkey n j
+    mapkey N J
+    mapkey e k
+    mapkey E K
+    mapkey o l
+    mapkey O L
+    mapkey k n
+    mapkey K N
+    mapkey u i
+    mapkey U I
+    mapkey r e
+    mapkey R E
     
 
 # <a id='russian'></a>Russian Language Keyboards
