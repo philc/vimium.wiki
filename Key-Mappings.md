@@ -5,6 +5,7 @@ To use any one of these mappings, copy their list of `map` commands and and past
 * [Emacs](#emacs)
 * [Kakoune](#kakoune)
 * [Workman](#Workman)
+* [Bépo](#bepo)
 * [Russian](#russian-language-keyboards)
 * [Bulgarian](#bulgarian-language-keyboards)
 * [Hebrew](#hebrew-language-keyboards)
@@ -71,6 +72,23 @@ Contributed by [@scribbles](https://github.com/scribbles).
     mapkey r e
     mapkey R E
     
+# <a id='Bepo'></a>Bépo
+
+  [Bépo](https://en.wikipedia.org/wiki/B%C3%89PO) is an optimized layout for French.
+
+    map t scrollDown
+    map s scrollUp
+    map c scrollLeft
+    map r scrollRight
+    map l reload
+    map L reload hard
+    map C goBack
+    map R goForward
+    map j createTab
+    map J Vomnibar.activateTabSelection
+    map T previousTab
+    map S nextTab
+
 
 # <a id='russian'></a>Russian Language Keyboards
 
