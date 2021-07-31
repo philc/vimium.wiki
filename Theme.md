@@ -52,12 +52,12 @@
 
 ---
 
-## [Vimium Dark Theme](https://github.com/jazal1/vimium-dark-theme)
+## [Vimium Dark Theme](https://github.com/gajzl/vimium-dark-theme)
 ![Vomnibar_Screenshot](https://user-images.githubusercontent.com/52131706/103149582-5c5d7b80-479d-11eb-8ec8-f0f3a1815b20.png)
 ![Hints_screenshot](https://user-images.githubusercontent.com/52131706/103149575-4780e800-479d-11eb-9fb0-30c18f6bfdd5.png)
 
 ---
 
-## [Vimium Dark Theme 2](https://github.com/jazal1/vimium-dark-theme-2)
-![Vomnibar_Screenshot](https://raw.githubusercontent.com/jazal1/vimium-dark-theme-2/master/screenshot-vomnibar.png)
-![Hints_screenshot](https://raw.githubusercontent.com/jazal1/vimium-dark-theme-2/master/screenshot-link-hints.png)
+## [Vimium Dark Theme 2](https://github.com/gajzl/vimium-dark-theme-2)
+![Vomnibar_Screenshot](https://raw.githubusercontent.com/gajzl/vimium-dark-theme-2/master/screenshot-vomnibar.png)
+![Hints_screenshot](https://raw.githubusercontent.com/gajzl/vimium-dark-theme-2/master/screenshot-link-hints.png)
