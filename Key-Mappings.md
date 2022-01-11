@@ -13,6 +13,7 @@ To use any one of these mappings, copy their list of `map` commands and and past
 * [Georgian](#georgian-language-keyboards)
 * [Armenian](#armenian-language-keyboards)
 * [Greek](#greek-language-keyboards)
+* [Korean](#korean-language-keyboards)
 
 # <a id='emacs'></a>Emacs
 
@@ -628,3 +629,20 @@ Contributed by [@teotsi](https://github.com/teotsi).
 
     map  ω enterVisualMode
     map  Ω enterVisualLineMode
+
+# <a id='korean'></a>Korean Language Keyboards
+
+Contributed by [@a1p4ca](https://github.com/a1p4ca).
+
+
+    map ㅓ scrollDown
+    map ㅏ scrollUp
+    map ㅗ scrollLeft
+    map ㅣ scrollRight
+    map ㅇ scrollPageDown
+    map ㅕ scrollPageUp
+    map ㅛㅛ copyCurrentUrl
+    map ㅅ createTab
+    map ㅎㅆ previousTab
+    map ㅎㅅ nextTab
+    map ㅌ removeTab
