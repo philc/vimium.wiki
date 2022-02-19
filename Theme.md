@@ -61,3 +61,9 @@
 ## [Vimium Dark Theme 2](https://github.com/gajzl/vimium-dark-theme-2)
 ![Vomnibar_Screenshot](https://raw.githubusercontent.com/gajzl/vimium-dark-theme-2/master/screenshot-vomnibar.png)
 ![Hints_screenshot](https://raw.githubusercontent.com/gajzl/vimium-dark-theme-2/master/screenshot-link-hints.png)
+
+## [Catppuccin Theme](https://github.com/catppuccin/vimium)
+![Vomnibar_Screenshot](https://user-images.githubusercontent.com/41034356/154815654-f1886de6-0723-4df4-8f8b-b724cb1a99a3.png)
+![Hints_screenshot](https://user-images.githubusercontent.com/41034356/154815698-108195c7-37ee-4866-9a4c-15f2bcbb9aef.png)
+
+
