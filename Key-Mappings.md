@@ -14,7 +14,99 @@ To use any one of these mappings, copy their list of `map` commands and and past
 * [Armenian](#armenian-language-keyboards)
 * [Greek](#greek-language-keyboards)
 * [Korean](#korean-language-keyboards)
+* [Arabic](#Arabic-language-keyboards)
 
+# <a id='Arabic'></a>Arabic language keyboards
+
+Contributed by [@Adamkaram](https://github.com/Adamkaram).
+``` vim
+mapKey ض q 
+mapKey ص w 
+mapKey ث e 
+mapKey ق r 
+mapKey ف t 
+mapKey غ y 
+mapKey ع u 
+mapKey ه i 
+mapKey خ o 
+mapKey ح p 
+mapKey ج [ 
+mapKey چ ] 
+mapKey ش a 
+mapKey س s 
+mapKey ی d 
+mapKey ب f 
+mapKey ل g 
+mapKey ا h 
+mapKey ت j 
+mapKey ن k 
+mapKey م l 
+mapKey ک ; 
+mapKey گ ' 
+mapKey ظ z 
+mapKey ط x 
+mapKey ز c 
+mapKey ر v 
+mapKey ذ b 
+mapKey د n 
+mapKey پ m 
+mapKey و , 
+mapKey . . 
+mapKey ْ Q 
+mapKey ٌ W 
+mapKey ٍ E 
+mapKey ً R 
+mapKey ُ T 
+mapKey ِ Y 
+mapKey َ U 
+mapKey ّ I 
+mapKey ] O 
+mapKey [ P 
+mapKey } { 
+mapKey { } 
+mapKey | | 
+mapKey ؤ A 
+mapKey ئ S 
+mapKey ي D 
+mapKey إ F 
+mapKey أ G 
+mapKey آ H 
+mapKey ة J 
+mapKey » K 
+mapKey « L 
+mapKey : : 
+mapKey ؛ " 
+mapKey ك Z 
+mapKey ٓ X 
+mapKey ژ C 
+mapKey ٰ V 
+mapKey ‌ B 
+mapKey ٔ N 
+mapKey ء M 
+mapKey < < 
+mapKey > > 
+mapKey ؟ ? 
+mapKey ٬ @ 
+mapKey ٫ # 
+mapKey ﷼ $ 
+mapKey ٪ % 
+mapKey × ^ 
+mapKey ، & 
+mapKey ) ( 
+mapKey ( ) 
+mapKey ـ _ 
+mapKey ۱ 1 
+mapKey ۲ 2 
+mapKey ۳ 3 
+mapKey ۴ 4 
+mapKey ۵ 5 
+mapKey ۶ 6 
+mapKey ۷ 7 
+mapKey ۸ 8 
+mapKey ۹ 9 
+mapKey ۰ 0 
+
+```
 # <a id='emacs'></a>Emacs
 
 Contributed by [@lorensr](https://github.com/lorensr).
