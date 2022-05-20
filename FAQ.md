@@ -52,3 +52,11 @@ Some Linux systems have applied Wayland, while Firefox can not work prefectly on
 Some systems may use a script to setup environment variables and then run Firefox, but if a script writes `export MOZ_USE_XINPUT2=1`, then the detection will also fail. In this case please modify the script and ensure `MOZ_USE_XINPUT2` is empty or `0`.
 
 For more discussions, please see [#3386](https://github.com/philc/vimium/issues/3386).
+
+### Can Vimium's Vomnibar use the custom search engines I've defined in the browser?
+
+No, but there's a workaround.
+
+The search engines defined in `chrome://settings/searchEngines` are not readable by extensions. 
+
+So, this functionality is re-implemented in Vimium. You can define search engines in "Custom search engines" on the Vimium Options page, and they will be usable when typing into the Vomnibar.
