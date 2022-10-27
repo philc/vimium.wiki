@@ -1,4 +1,3 @@
-
 ## [https://github.com/dracula/vimium](https://github.com/dracula/vimium)
 
 ![Vomnibar Screenshot](https://github.com/dracula/vimium/blob/master/screenshot.png)
@@ -23,12 +22,12 @@
 
 ---
 
-## [https://github.com/thuanpham2311/vimium_dark_theme](https://github.com/thuanpham2311/vimium_dark_theme)
+## [https://github.com/thuanowa/vimium_dark_theme](https://github.com/thuanowa/vimium_dark_theme)
 
-![Insert Screenshot](https://raw.githubusercontent.com/thuanpham2311/vimium_dark_theme/master/img/2020-02-25_15-10.png)
-![Search text in page Screenshot](https://raw.githubusercontent.com/thuanpham2311/vimium_dark_theme/master/img/2020-02-25_15-10_1.png)
-![Vomnibar Screenshot](https://raw.githubusercontent.com/thuanpham2311/vimium_dark_theme/master/img/2020-02-25_15-09_1.png)
-![Hints screenshot](https://raw.githubusercontent.com/thuanpham2311/vimium_dark_theme/master/img/2020-02-25_15-10_2.png)
+![Insert Screenshot](https://raw.githubusercontent.com/thuanowa/vimium_dark_theme/master/img/2020-02-25_15-10.png)
+![Search text in page Screenshot](https://raw.githubusercontent.com/thuanowa/vimium_dark_theme/master/img/2020-02-25_15-10_1.png)
+![Vomnibar Screenshot](https://raw.githubusercontent.com/thuanowa/vimium_dark_theme/master/img/2020-02-25_15-09_1.png)
+![Hints screenshot](https://raw.githubusercontent.com/thuanowa/vimium_dark_theme/master/img/2020-02-25_15-10_2.png)
 
 ---
 
