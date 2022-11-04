@@ -51,7 +51,7 @@ class DuckDuckGo extends RegexpEngine
     suggestion.phrase for suggestion in JSON.parse xhr.responseText
 ```
 
-For details and more examples, see [here](https://github.com/philc/vimium/blob/master/background_scripts/completion_engines.coffee).
+For details and more examples, see [here](https://github.com/philc/vimium/blob/master/background_scripts/completion_engines.js).
 
 ## Completion for default search
 
