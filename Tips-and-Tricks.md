@@ -68,7 +68,6 @@ _Custom key mappings_:
 ```
 map s Vomnibar.activate keyword=g
 map w Vomnibar.activate keyword=w
-
 ```
 
 (Note the additional `keyword=X` option.  This selects the custom search engine to activate.)
@@ -76,6 +75,21 @@ map w Vomnibar.activate keyword=w
 Configured this way, keyboard shortcuts `s` and `w` launch the Vomnibar directly in custom-search mode for Google and Wikipedia, respectively.
 
 Such keyword options can only be used for `Vomnibar.activate` and `Vomnibar.activateInNewTab`.
+
+### Google site search
+Choose a search engine to add to Custom search engines
+```
+gscs: javascript:location='https://www.google.com/search?num=100&q=site:'+escape(location.hostname)+'+%s'
+ddgss: javascript:location='https://start.duckduckgo.com/?q=site:'+escape(location.hostname)+'+%s'
+```
+Create Vomnibar binding using mapping:
+```
+map \ Vomnibar.activate keyword=ddgss
+```
+I used <kbd>\\</kbd> just to test things out; of course you can use whatever you want. This will replace the current tab with the result of the running the Javascript. If you want to run in it a new tab then use:
+```
+map \ Vomnibar.activateInNewTab keyword=ddgss
+```
 
 ### Custom key mappings with a count
 
@@ -91,7 +105,6 @@ The following open multiple links in new tabs, switching to each as it is create
 
 ```
 map qf LinkHints.activateModeToOpenInNewForegroundTab count=999999
-
 ```
 
 ### Using the Escape key in inputs
