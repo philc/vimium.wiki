@@ -54,6 +54,9 @@ sh: http://symbolhound.com/?q=%s SymbolHound
 ud: https://www.urbandictionary.com/define.php?term=%s UrbanDictionary
 wa: https://www.wolframalpha.com/input/?i=%s Wolfram|Alpha
 qw: https://www.qwant.com/?q=%s&t=all
+ph: https://www.phind.com/search?q=%s Phind
+mdn: https://developer.mozilla.org/en-US/search?q=%s MDN
+v: https://search.brave.com/search?q=%s Brave Search
 yt: https://www.youtube.com/results?search_query=%s YouTube
 imdb: https://www.imdb.com/find?s=all&q=%s IMDB
 trello: https://trello.com/search?q=%s Trello
