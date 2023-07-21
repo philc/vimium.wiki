@@ -40,18 +40,11 @@ b: https://www.bing.com/search?q=%s Bing
 
 ## Contributing completion engines
 
-PRs contributing completion engines are most welcome.  Completion engines are not hard to write.  Here's an example:
+Completion engines are not hard to write, but pull requests contributing
+new ones are [unlikely to be merged](https://github.com/philc/vimium/pull/4238)
+unless they are for a particularly popular provider.
 
-```Coffeescript
-class DuckDuckGo extends RegexpEngine
-  # Example search URL: https://duckduckgo.com/?q=%s
-  constructor: -> super "^https?://([a-z]+\.)?duckduckgo\.com/"
-  getUrl: (queryTerms) -> Utils.createSearchUrl queryTerms, "https://duckduckgo.com/ac/?q=%s"
-  parse: (xhr) ->
-    suggestion.phrase for suggestion in JSON.parse xhr.responseText
-```
-
-For details and more examples, see [here](https://github.com/philc/vimium/blob/master/background_scripts/completion_engines.js).
+For details and examples, see [completion_engines.js](https://github.com/philc/vimium/blob/master/background_scripts/completion_engines.js).
 
 ## Completion for default search
 
