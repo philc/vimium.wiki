@@ -15,23 +15,24 @@ Process for handling tickets and pull requests
 
 This process is currently only done by Phil, Ilya or Steve.
 
-1. Increment the version number in manifest.json. If the major and/or minor version number changes, then users will be notified about the new release;
+1. Ensure debug logging is not enabled in lib/utils.js
+2. Increment the version number in manifest.json. If the major and/or minor version number changes, then users will be notified about the new release;
    otherwise they will not.  `1.45` and `1.45.0` are taken to be identical, so for patch releases start with `1.45.1`.
-2. Update the Changelog in README.md
+3. Update the Changelog in README.md
 
     You can see a summary of commits since the last version: `git log --oneline v1.45..`
 
-3. Push your commits
-4. Create a git tag for this newly released version
+4. Push your commits
+5. Create a git tag for this newly released version
 
         git tag -a v1.45 -m "v1.45 release"
 
-5. Push the new tag to the appropriate remote
+6. Push the new tag to the appropriate remote
 
         git push origin v1.45
 
-6. Run `./make.js package`
-7. Take the distributable found in `dist` and upload it
+7. Run `./make.js package`
+8. Take the distributable found in `dist` and upload it
    [here](https://chrome.google.com/webstore/developer/dashboard)
-8. Upload to the Firefox addons store [here](https://addons.mozilla.org/en-US/developers/addon/vimium-ff/edit).
-9. Celebrate
+9. Upload to the Firefox addons store [here](https://addons.mozilla.org/en-US/developers/addon/vimium-ff/edit).
+10. Celebrate
