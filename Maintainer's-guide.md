@@ -13,7 +13,7 @@ Process for handling tickets and pull requests
 
 ## How to release Vimium to the Chrome Store
 
-This process is currently only done by Phil, Ilya or Steve.
+This process is currently only done by Phil.
 
 1. Ensure debug logging is not enabled in lib/utils.js
 2. Increment the version number in manifest.json. If the major and/or minor version number changes, then users will be notified about the new release;
