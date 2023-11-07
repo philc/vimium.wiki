@@ -1,6 +1,6 @@
 Here are the details of the permissions that Vimium requires.
 
-**"Access your data on all websites" permission**
+**"Access your data for all websites"**
 
 Vimium requires this permission because it loads JavaScript on every page to execute commands
 whenever you type one of Vimium's shortcut keys.
