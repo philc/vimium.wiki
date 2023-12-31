@@ -32,7 +32,8 @@ This process is currently only done by Phil.
         git push origin v1.45
 
 7. Run `./make.js package`
-8. Take the distributable found in `dist` and upload it
-   [here](https://chrome.google.com/webstore/developer/dashboard)
-9. Upload to the Firefox addons store [here](https://addons.mozilla.org/en-US/developers/addon/vimium-ff/edit).
-10. Celebrate
+8. Take the distributable found in `dist` and upload to the 
+   [Chrome Store](https://chrome.google.com/webstore/developer/dashboard)
+9. Upload to the [Firefox addons store](https://addons.mozilla.org/en-US/developers/addon/vimium-ff/edit).
+10. Upload to the [Edge store](https://partner.microsoft.com/en-us/dashboard/microsoftedge/overview)
+11. Celebrate
