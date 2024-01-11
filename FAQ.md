@@ -31,11 +31,15 @@ As a workaround, Vimium has a lightweight replacement for Chrome's Omnibox. It's
 
 ### Why doesn't Vimium's Vomnibar use the custom search engines that can be configured in Chrome?
 
-We would if we could, but unfortunately [extensions cannot access](https://code.google.com/p/chromium/issues/detail?id=70700) the custom search engines which have been configured in Chrome. [Here are instructions](https://github.com/philc/vimium/wiki/Search-Engines) for quickly setting up custom search engines in Vimium's Vomnibar.
+### Can Vimium's Vomnibar use the custom search engines I've defined in the browser?
+
+No -- unfortunately [extensions cannot access](https://code.google.com/p/chromium/issues/detail?id=70700) the custom search engines which have been configured in the browser.
+
+However, there's a workaround: [here are instructions](https://github.com/philc/vimium/wiki/Search-Engines) for quickly setting up custom search engines in Vimium's Vomnibar.
 
 ###  Why, once I hit "gs" for viewing page source, Vimium does not work on newly opened source page view tab?
 
-This is because chrome doesn't allow extensions to access that window.
+This is because chrome doesn't allow extensions to run on tabs which are in "view source" mode.
 
 ### How can I get Vimium to work on Chrome's New-Tab Page?
 
@@ -45,10 +49,3 @@ The New-Tab Page now supports Chrome extensions. Chrome focuses the omnibox when
 
 Chrome won't let extensions like Vimium interfere with certain application-level key bindings.
 
-### Can Vimium's Vomnibar use the custom search engines I've defined in the browser?
-
-No, but there's a workaround.
-
-The search engines defined in `chrome://settings/searchEngines` are not readable by extensions. 
-
-So, this functionality is re-implemented in Vimium. You can define search engines in "Custom search engines" on the Vimium Options page, and they will be usable when typing into the Vomnibar.
