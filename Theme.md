@@ -76,3 +76,7 @@
 ![Vomnibar-screenshot-alpenglow](https://user-images.githubusercontent.com/100675600/198146483-8e97862b-7e98-4edb-aaa7-f4a811471433.png)
 
 ![Help-screenshot-alpenglow](https://user-images.githubusercontent.com/100675600/198147006-3fa572d1-291a-4785-845e-bd1c02b6a860.png)
+
+---
+## [Simple Glass Theme](https://github.com/mxxjng/vimium-glass-theme)
+![Vomnibar_Screenshot](https://raw.githubusercontent.com/mxxjng/vimium-glass-theme/main/images/vomnibar.png)
