@@ -129,6 +129,9 @@ Also these:
 
     map <a-<> scrollToTop
     map <a->> scrollToBottom
+    map <c-h> showHelp
+    map <c-x>b Vomnibar.activateTabSelection
+    map <c-x><c-f> Vomnibar.activate
 
 but this very well might not parse correctly. I didn't test them since they work by default in Chrome on a Mac.
 
