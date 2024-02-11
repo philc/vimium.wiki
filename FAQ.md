@@ -11,9 +11,9 @@ Visit `chrome://extensions`, and tick the box *Allow access to file URLs* next t
 (Some users have reported that you need to untick then retick this flag when Vimium upgrades.)<br>
 (The box *Allow access to file URLs* moved to extension `Details`)
 
-### Why doesn't Vimium work on the Chrome Store or URLs starting with chrome://?
+### Why doesn't Vimium work on the Chrome Store or URLs starting with chrome://, like the new tab page?
 
-Chrome disables all extensions on these pages for security reasons.
+Chrome disables all extensions on these pages, for security reasons. There's no way for Vimium or any extension to run on those pages.
 
 ### Why does the Vimium extension require so many Chrome permissions?
 
