@@ -22,18 +22,21 @@ This process is currently only done by Phil.
 
     You can see a summary of commits since the last version: `git log --oneline v1.45..`
 
-4. Push your commits
-5. Create a git tag for this newly released version
+4. Push commits, tag this version
 
-        git tag -a v1.45 -m "v1.45 release"
 
-6. Push the new tag to the appropriate remote
+```
+(git pull before edits)
+VERSION=v2.1.2
+git commit -a -m "Bump version to $VERSION"
+git push
+git tag -a $VERSION -m "$VERSION release"
+git push origin $VERSION
+./make.js package
+```
 
-        git push origin v1.45
-
-7. Run `./make.js package`
-8. Take the distributable found in `dist` and upload to the 
+5. Take the distributable found in `dist` and upload to the 
    [Chrome Store](https://chrome.google.com/webstore/developer/dashboard)
-9. Upload to the [Firefox addons store](https://addons.mozilla.org/en-US/developers/addon/vimium-ff/edit).
-10. Upload to the [Edge store](https://partner.microsoft.com/en-us/dashboard/microsoftedge/overview)
-11. Celebrate
+6. Upload to the [Firefox addons store](https://addons.mozilla.org/en-US/developers/addon/vimium-ff/edit).
+7. Upload to the [Edge store](https://partner.microsoft.com/en-us/dashboard/microsoftedge/overview)
+8. Celebrate
