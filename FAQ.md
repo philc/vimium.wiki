@@ -29,8 +29,6 @@ The Omnibox is the URL box in Chrome. It's super handy, but you can't access it 
 
 As a workaround, Vimium has a lightweight replacement for Chrome's Omnibox. It's easy to focus using a single keyboard shortcut, and it has a powerful and very practical completion system. You can also use it to help you jump to any tab or bookmark.
 
-### Why doesn't Vimium's Vomnibar use the custom search engines that can be configured in Chrome?
-
 ### Can Vimium's Vomnibar use the custom search engines I've defined in the browser?
 
 No -- unfortunately [extensions cannot access](https://code.google.com/p/chromium/issues/detail?id=70700) the custom search engines which have been configured in the browser.
