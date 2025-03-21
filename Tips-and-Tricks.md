@@ -32,12 +32,6 @@ Some web pages use frames.  The `gf` command can be used to move the focus betwe
 
 Nevertheless, on pages with many frames, it can be difficult to keep track of which frame contains the focus.  The `gF` command returns the focus to the main frame.
 
-### Repeat recent Vomnibar queries
-
-In omni mode (`o` or `O`), when the Vomnibar is initially opened, `<Tab>` opens a list of recent queries and searches.  When selected, searches can be re-run or edited.
-
-Similarly, for custom search engines, immediately after launching the custom search engine, `<Tab>` opens a list of recent queries with that search engine.
-
 ### Editing the URL of a history item in Vomnibar
 
 If you select an item from your history in the Vomnibar, you can manually edit its URL by typing Ctrl-Enter.
