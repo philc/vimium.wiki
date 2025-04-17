@@ -6,10 +6,7 @@ You can also view and edit all of the sites for which Vimium has been disabled o
 
 ### How can I use Vimium on `file://...` URLs?
 
-Visit `chrome://extensions`, and tick the box *Allow access to file URLs* next to Vimium.
-
-(Some users have reported that you need to untick then retick this flag when Vimium upgrades.)<br>
-(The box *Allow access to file URLs* moved to extension `Details`)
+Visit `chrome://extensions`, click on the "Details" button next to Vimium, and check the box *Allow access to file URLs*.
 
 ### Why doesn't Vimium work on the Chrome Store or URLs starting with chrome://?
 
