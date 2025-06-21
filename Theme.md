@@ -80,3 +80,8 @@
 ---
 ## [Simple Glass Theme](https://github.com/mxxjng/vimium-glass-theme)
 ![Vomnibar_Screenshot](https://raw.githubusercontent.com/mxxjng/vimium-glass-theme/main/images/vomnibar.png)
+
+---
+## [Zen Theme](https://github.com/RanMd/vimium-zen-theme)
+![Vomnibar_Screenshot](https://github.com/RanMd/vimium-zen-theme/blob/main/images/Vomnibar.webp)
+![Hints_screenshot](https://github.com/RanMd/vimium-zen-theme/blob/main/images/Hints.webp)
