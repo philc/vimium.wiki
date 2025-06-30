@@ -39,4 +39,13 @@ git push origin $VERSION
    [Chrome Store](https://chrome.google.com/webstore/developer/dashboard)
 6. Upload to the [Firefox addons store](https://addons.mozilla.org/en-US/developers/addon/vimium-ff/edit).
 7. Upload to the [Edge store](https://partner.microsoft.com/en-us/dashboard/microsoftedge/overview)
-8. Celebrate
+8. Publish the command listing page to vimium.github.io, if it has been changed:
+
+```
+cd ~/projects/vimium.github.io
+git pull
+rm -Rf commands
+cp -Rf ~/projects/vimium/dist/command_listing_page ./
+git commit -a -m "Update command listing page"
+git push
+```
