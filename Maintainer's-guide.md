@@ -42,7 +42,7 @@ git push origin $VERSION
 8. Publish the command listing page to vimium.github.io, if it has been changed:
 
 ```
-cd ~/projects/vimium.github.io
+cd ~/projects/vimium.github.com
 git pull
 rm -Rf commands
 cp -Rf ~/projects/vimium/dist/command_listing_page ./
