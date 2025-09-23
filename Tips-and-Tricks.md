@@ -209,6 +209,6 @@ map <a-.> moveTabRight count=99
 
 ### Have nextTab and previousTab command work on all pages, even restricted ones
 
-[philc] Unfortunately, Vimium can't run on some tabs (see the [FAQ](https://support.apple.com/guide/mac-help/create-keyboard-shortcuts-for-apps-mchlp2271/mac)). So, if you switch to one of these disabled tabs while cycling through your tabs, Vimium's tab switching shortcuts will not work, and you'll have to use the browser's tab-switching shortcut to move off of that disabled tab.
+[philc] Unfortunately, Vimium can't run on some tabs (see the [FAQ](../faq)). So, if you switch to one of these disabled tabs while cycling through your tabs, Vimium's tab switching shortcuts will not work, and you'll have to use the browser's tab-switching shortcut to move off of that disabled tab.
 
 To avoid this problem, I use a system-wide shortcut for switching tabs, so that the shortcuts work in all apps which use tabs: all browsers, terminal, text editors. On Mac, I do this with [Karabiner Elements](https://karabiner-elements.pqrs.org/) with [this configuration](https://gist.github.com/philc/43cbc114ac922df3b83cc0c23b6059eb). This remaps `cmd-j` to `cmd-opt-leftArrow` and `cmd-k` to `cmd-opt-rightArrow`, which are the tab-switching shortcut used by most MacOS apps. If an app uses a different shortcut for switching tabs, I rebind that app's shortcut to be `cmd-opt-leftArrow` ([howto article](https://support.apple.com/guide/mac-help/create-keyboard-shortcuts-for-apps-mchlp2271/mac)).
