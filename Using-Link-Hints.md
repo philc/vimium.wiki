@@ -8,7 +8,7 @@ with the thing you want to click.
 
 Although hints are shown in upper case, you type them in lower case in order to
 open the link in the current tab. If you type the hints in upper case, the link
-will open in a new tab. This behavior is reversed then using capital `F` to
+will open in a new tab. This behavior is reversed when using capital `F` to
 enter the link-hint mode.
 
 ## Filtered Hints
