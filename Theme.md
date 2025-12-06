@@ -85,3 +85,7 @@
 ## [Zen Theme](https://github.com/RanMd/vimium-zen-theme)
 ![Vomnibar_Screenshot](https://github.com/RanMd/vimium-zen-theme/blob/main/images/Vomnibar.webp)
 ![Hints_screenshot](https://github.com/RanMd/vimium-zen-theme/blob/main/images/Hints.webp)
+
+---
+## [Horizon Theme](https://github.com/chars-mc/vimium-horizon-theme)
+![Horizon Theme](https://github.com/chars-mc/vimium-horizon-theme/blob/main/screenshots/vomnibar.png)
