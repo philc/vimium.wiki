@@ -220,11 +220,11 @@ The default key mappings for scrollLeft/scrollRight and goBack/goForward are h/l
 That way, you transfer having to press Shift to the commands you use less frequently.
 
 ```
-map h goBack
-map l goForward
-
 map H scrollLeft
 map L scrollRight
+
+map h goBack
+map l goForward
 ```
 
 ### Swap the key mapping for nextTab and previousTab (Firefox vertical tabs)
