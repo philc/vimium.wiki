@@ -226,3 +226,12 @@ map l goForward
 map H scrollLeft
 map L scrollRight
 ```
+
+### Swap the key mapping for nextTab and previousTab (Firefox vertical tabs)
+
+The default key mappings for nextTab and previousTab are K and J, respectively. Consider if it makes sense for you to swap these key mappings. This might be the case if you use vertical tabs in Firefox, as the default key mappings behave opposite to how they do in Vim.
+
+```
+map J nextTab
+map K previousTab
+```
