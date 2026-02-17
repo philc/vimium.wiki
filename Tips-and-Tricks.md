@@ -1,6 +1,10 @@
-### Moving in the Vomnibar's list
+### Vomnibar shortcuts
 
-When the Vomnibar is open and there is a list of items, you can move down and up through them with the `<Tab>`/`<Shift><Tab>`, `c-n`/`c-p` or `c-j`/`c-k` combinations.
+When the Vomnibar is open:
+
+* `<Tab>`/`<Shift><Tab>`, `c-n`/`c-p` or `c-j`/`c-k`: move the cursor up or down the list.
+* `<Shift-Enter>`: open the selection in a new tab, rather than the current tab.
+* `<Ctrl-Enter>`: edit the URL of the currently selected item.
 
 ### Recently-Visited Tabs
 
@@ -31,10 +35,6 @@ Smooth scrolling is enabled by default, but can be disabled on the options page 
 Some web pages use frames.  The `gf` command can be used to move the focus between frames.  When selecting frames in this way, the border of the active frame flashes yellow.
 
 Nevertheless, on pages with many frames, it can be difficult to keep track of which frame contains the focus.  The `gF` command returns the focus to the main frame.
-
-### Editing the URL of a history item in Vomnibar
-
-If you select an item from your history in the Vomnibar, you can manually edit its URL by typing Ctrl-Enter.
 
 ### Hovering over links using LinkHints
 
