@@ -38,7 +38,7 @@ Nevertheless, on pages with many frames, it can be difficult to keep track of wh
 
 ### Hovering over links using LinkHints
 
-The `LinkHints.activateMode` command takes an optional "action" argument, which allows for actions other than "click". You can bind these actions to separate hotkeys. Here's an example:
+The `LinkHints.activateMode` command takes an optional "action" argument, which allows for actions other than "click". You can bind these actions to separate hotkeys. See the [docs](https://vimium.github.io/commands/#LinkHints.activateMode). Here's an example:
 
 ```
 map X LinkHints.activateMode action=hover
