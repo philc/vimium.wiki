@@ -38,9 +38,14 @@ This is because chrome doesn't allow extensions to run on tabs which are in "vie
 
 ### How can I get Vimium to work on Chrome's New-Tab Page?
 
-The New-Tab Page now supports Chrome extensions. Chrome focuses the omnibox when the New-Tab Page is opened, so to use a Vimium command you should focus the page by clicking, double-tapping `<F6>` or pressing `<Tab>`.  If this isn't to your liking, you could try using an extension which bounces the new-tab page to a [page of your choice](https://chrome.google.com/webstore/detail/new-tab-redirect/icpgjfneehieebagbmdbhnlpiopdcmna) which supports Vimium better.
+This is not possible, because Chrome does not allow extensions to run on its new tab page, or the new tab pages provided by other extensions.
+
+Vimium can provide its own new tab page. See this section of the [README](https://github.com/philc/vimium/blob/master/README.md#how-to-allow-vimium-to-work-on-new-tab-pages) for details.
 
 ### Why can't I remap Ctrl-N and similar keys on Linux and Windows?
 
-Chrome won't let extensions like Vimium interfere with certain application-level key bindings.
+Browsers won't let extensions like Vimium interfere with certain application-level key bindings.
 
+### Can Vimium work on tabs which are showing PDF files?
+
+Unfortunately no. Browsers do not support extensions running on their PDF viewer pages.
