@@ -44,7 +44,7 @@ Completion engines are not hard to write, but pull requests contributing
 new ones are [unlikely to be merged](https://github.com/philc/vimium/pull/4238)
 unless they are for a particularly popular provider.
 
-For details and examples, see [completion_engines.js](https://github.com/philc/vimium/blob/master/background_scripts/completion_engines.js).
+For details and examples, see [completion_engines.js](https://github.com/philc/vimium/blob/master/background_scripts/completion/search_engines.js).
 
 ## Completion for default search
 
